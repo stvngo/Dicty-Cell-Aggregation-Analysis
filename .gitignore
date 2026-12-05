@@ -31,3 +31,8 @@ simulation/output/
 
 # Videos embedded in README.md are committed
 !assets/video/*.mp4
+
+# experiments: run outputs are versioned with DVC, not git
+experiments/_cache/
+experiments/.venv/
+experiments/*/runs/

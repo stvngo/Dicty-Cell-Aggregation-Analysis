@@ -1,0 +1,8 @@
+[core]
+    remote = rappel-store
+    autostage = true
+    analytics = false
+[cache]
+    type = "reflink,hardlink,copy"
+['remote "rappel-store"']
+    url = /home/stvngo/research/dicty-dvc-store

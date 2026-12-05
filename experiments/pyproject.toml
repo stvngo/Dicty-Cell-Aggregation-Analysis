@@ -1,0 +1,35 @@
+[project]
+name = "dicty-tracking-experiments"
+version = "0.1.0"
+description = "Native re-implementations and alternatives to TrackMate's Advanced Kalman Tracker for Dictyostelium aggregation movies"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "tifffile>=2024.5",
+    "scikit-image>=0.24",
+    "opencv-python-headless>=4.10",
+    "matplotlib>=3.9",
+    "imageio>=2.34",
+    "imageio-ffmpeg>=0.5",
+    "numba>=0.60",
+    "networkx>=3.3",
+    "tqdm>=4.66",
+    "joblib>=1.4",
+    "pyyaml>=6.0",
+    "huggingface_hub>=0.30",
+    "laptrack>=0.16",
+    "trackpy>=0.6",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["dictytrack/tests"]
+pythonpath = ["."]
