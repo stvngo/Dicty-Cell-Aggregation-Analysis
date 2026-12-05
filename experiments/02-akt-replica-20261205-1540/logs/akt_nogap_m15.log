@@ -1,0 +1,14 @@
+params {'kalman_radius': 5.0, 'initial_radius': 5.0, 'max_frame_gap': 30, 'allow_gap_closing': False, 'gap_max_distance': 15.0, 'allow_merging': True, 'merge_max_distance': 15.0, 'allow_splitting': True, 'split_max_distance': 15.0, 'alt_factor': 1.05, 'cutoff_percentile': 0.9, 'percentile_method': 'higher', 'kalman_occlusion_cumulative': True}
+557430 spots (557430 with reference IDs)
+  kalman frame 500: active filters 9, edges 4644, 1s
+  kalman frame 1000: active filters 12, edges 9388, 2s
+  kalman frame 1500: active filters 21, edges 16305, 3s
+  kalman frame 2000: active filters 39, edges 25887, 4s
+  kalman frame 2500: active filters 138, edges 52235, 5s
+  kalman frame 3000: active filters 501, edges 148989, 9s
+  kalman frame 3500: active filters 431, edges 346125, 17s
+  kalman stage: 550834 edges in 25s
+  segment stage: 6254 segments, 9739 candidates
+  segment stage: 6691 edges, total 30s
+{'ref_edges': 551198, 'our_edges': 557525, 'common_directed': 550865, 'common_undirected': 550865, 'edge_recall': 0.9993958613783069, 'edge_precision': 0.9880543473386844, 'ref_only_dt_hist': {1.0: 303, 2.0: 5, 3.0: 6, 4.0: 3, 5.0: 1, 6.0: 2, 8.0: 1, 11.0: 1, 12.0: 3, 15.0: 1}, 'ours_only_dt_hist': {1: 6652, 2: 2, 3: 1, 4: 1, 11: 1, 14: 1, 18: 1, 21: 1}, 'seconds': 30.048277616500854, 'n_spots_in_tracks': 557088, 'spots_in_tracks_equal_ref_set': 0.9993846772066857}
+{'max_dist': 0.5, 'frames': None, 'DET_P': 1.0, 'DET_R': 0.99938, 'DET_F1': 0.99969, 'n_ref_spots': 557431, 'n_pred_spots': 557088, 'n_matched': 557088, 'match_dist_mean': 0.0, 'area_exact_frac': 1.0, 'area_rel_err_median': 0.0, 'LNK_P': 0.98805, 'LNK_R': 0.9994, 'LNK_F1': 0.99369, 'n_ref_edges': 551198, 'n_pred_edges': 557525, 'MERGE_P': 0.01658, 'MERGE_R': 0.94643, 'MERGE_F1': 0.0326, 'n_ref_merge': 56, 'n_pred_merge': 3196, 'SPLIT_P': 0.00086, 'SPLIT_R': 1.0, 'SPLIT_F1': 0.00172, 'n_ref_split': 3, 'n_pred_split': 3495, 'IDTP_tree': 216163.0, 'IDP_tree': 0.38802, 'IDR_tree': 0.38778, 'IDF1_tree': 0.3879, 'IDTP_tracklet': 378963.0, 'IDP_tracklet': 0.68026, 'IDR_tracklet': 0.67984, 'IDF1_tracklet': 0.68005}
