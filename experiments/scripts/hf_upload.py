@@ -58,7 +58,11 @@ def main():
         t = stage / dst; t.parent.mkdir(parents=True, exist_ok=True)
         if not t.exists():
             t.hardlink_to(src)
-    api.upload_large_folder(repo_id=repo_id, repo_type="dataset", folder_path=stage)
+    if hasattr(api, "upload_large_folder"):          # huggingface_hub < 2
+        api.upload_large_folder(repo_id=repo_id, repo_type="dataset", folder_path=stage)
+    else:                                             # >= 2: upload_folder handles large files (Xet)
+        api.upload_folder(repo_id=repo_id, repo_type="dataset", folder_path=stage,
+                          commit_message="Raw movies + TrackMate CSVs (see MANIFEST.json)")
     remote = {f.path: f.size for f in api.list_repo_tree(repo_id, repo_type="dataset", recursive=True) if hasattr(f, "size")}
     bad = [d for d, v in manifest.items() if remote.get(d) != v["bytes"]]
     print("verified sizes:", "OK" if not bad else f"MISMATCH {bad}")
