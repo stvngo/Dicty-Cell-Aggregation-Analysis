@@ -1,0 +1,6 @@
+outs:
+- md5: c7a229e4eddf933645c9ce46c4432dbc.dir
+  size: 124895876
+  nfiles: 18
+  hash: md5
+  path: runs

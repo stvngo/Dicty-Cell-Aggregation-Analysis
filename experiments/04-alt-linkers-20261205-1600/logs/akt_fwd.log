@@ -1,0 +1,11 @@
+  kalman frame 500: active filters 428, edges 205608, 9s
+  kalman frame 1000: active filters 513, edges 404445, 18s
+  kalman frame 1500: active filters 134, edges 502014, 22s
+  kalman frame 2000: active filters 40, edges 528526, 25s
+  kalman frame 2500: active filters 20, edges 538297, 26s
+  kalman frame 3000: active filters 13, edges 545258, 27s
+  kalman frame 3500: active filters 10, edges 550034, 28s
+  kalman stage: 554686 edges in 29s
+  segment stage: 6318 segments, 82 candidates
+  segment stage: 80 edges, total 31s
+{"tag": "akt_fwd", "sec": 31, "LNK_P": 0.9901, "LNK_R": 0.9965, "LNK_F1": 0.9933, "MERGE_F1": 0.0656, "SPLIT_F1": 0.0256, "IDF1_tracklet": 0.9049, "n_spots": 561866, "n_edges": 554766, "frac_spots_linked": 0.998, "n_tracklets(>=2)": 6398, "tracklet_len_mean(frames, per detection)": 346.424, "tracklet_len_median(frames, per detection)": 253.0, "n_merges": 5, "n_splits": 75, "edges_gap>1": 5581, "link_len_p50": 0.117, "link_len_p99": 2.034, "link_len_max": 66.064, "frac_zero_length_links": 0.336}
