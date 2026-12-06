@@ -1,8 +1,8 @@
 #!/bin/bash
-# Render the 10 review videos. usage: render_all.sh [FADE]   (FADE=0: full trails -> videos/, FADE>0 -> videos_fade/)
+# Render the 10 review videos. usage: render_all.sh [FADE]   (FADE=0: full trails -> videos/, FADE>0 -> videos_fade<FADE>/)
 cd ~/research/dicty/experiments
 FADE=${1:-0}
-if [ "$FADE" -gt 0 ]; then V=09-review-videos-20261206/videos_fade; SUF="_fade$FADE"; EXTRA="--fade $FADE"; else V=09-review-videos-20261206/videos; SUF=""; EXTRA=""; fi
+if [ "$FADE" -gt 0 ]; then V=09-review-videos-20261206/videos_fade$FADE; SUF="_fade$FADE"; EXTRA="--fade $FADE"; else V=09-review-videos-20261206/videos; SUF=""; EXTRA=""; fi
 L=09-review-videos-20261206/logs; mkdir -p $V $L
 P=".venv/bin/python 09-review-videos-20261206/render_video.py"
 R2=02-akt-replica-20261205-1540/runs/20261205-154632-sw_m3
