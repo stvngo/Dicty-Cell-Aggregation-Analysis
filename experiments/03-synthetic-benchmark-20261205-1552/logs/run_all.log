@@ -1,0 +1,244 @@
+  sim t=0/1050 cells=3500 pairs=2477 speed=0.25 drift=0.00
+  sim t=200/1050 cells=3500 pairs=3306 speed=0.33 drift=0.05
+  sim t=400/1050 cells=3458 pairs=7708 speed=0.42 drift=0.11
+  sim t=600/1050 cells=3392 pairs=26601 speed=0.25 drift=0.05
+  sim t=800/1050 cells=3329 pairs=85191 speed=0.09 drift=0.00
+  sim t=1000/1050 cells=3316 pairs=154276 speed=0.08 drift=0.00
+  splatted
+  filtered
+{'preset': 'full', 'seconds': 108.34423065185547, 'n_cells_total': 3310, 'cells_in_view_first': 2527, 'cells_in_view_last': 3040, 'frac_dim_peak_solo_lt99': 0.5454801139336486, 'frac_dim_brightness_lt99': 0.3353867023871067}
+/home/stvngo/research/dicty-wt/03-synthetic/experiments/03-synthetic-benchmark-20261205-1552/runs/20261205-181234-bench_full_s0
+  sim t=0/650 cells=3500 pairs=2477 speed=0.25 drift=0.00
+  sim t=200/650 cells=3500 pairs=2418 speed=0.25 drift=0.00
+  sim t=400/650 cells=3500 pairs=2420 speed=0.25 drift=0.00
+  sim t=600/650 cells=3500 pairs=2460 speed=0.25 drift=0.00
+  splatted
+  filtered
+{'preset': 'early', 'seconds': 27.141191005706787, 'n_cells_total': 2645, 'cells_in_view_first': 2518, 'cells_in_view_last': 2508, 'frac_dim_peak_solo_lt99': 0.4601014673092091, 'frac_dim_brightness_lt99': 0.33972741173595716}
+/home/stvngo/research/dicty-wt/03-synthetic/experiments/03-synthetic-benchmark-20261205-1552/runs/20261205-181424-bench_early_s0
+  detect thr=99.0 rev=False: 184133 components, 152014 with AREA>=19.0 (15s)
+  AKT: 149971 edges (22s)
+stage                     early     stream    cluster
+real_frames               0-900  1100-2000  2200-4000
+synth_frames              0-197    249-502    560-999
+spots/frame real            407        104       12.2
+spots/frame synth           448        125       30.6
+area p50 real                52        168        116
+area p50 synth             54.8        168        458
+area p90 real               156   1.06e+03   3.71e+03
+area p90 synth              166   1.17e+03   1.99e+03
+disp p50 real            0.0967      0.199     0.0385
+disp p50 synth            0.113      0.238       0.16
+disp p90 real             0.384      0.652      0.236
+disp p90 synth             0.39       0.63      0.383
+frac>99 real              0.131      0.134      0.062
+frac>99 synth             0.146      0.181      0.107
+peaks>40 real          1.08e+03        446        159
+peaks>40 synth              933        362        144
+p50 real                   46.2       20.4       10.1
+p50 synth                    45       25.4       9.59
+p95 real                    135        142        130
+p95 synth                   134        150        169
+hist L1 (8-level bins)    0.296       0.18      0.207
+true cells in view     2.54e+03   2.89e+03   3.03e+03
+acf synth {1: 0.998, 2: 0.997, 5: 0.988, 10: 0.961, 20: 0.875, 30: 0.758, 50: 0.491, 80: 0.182}
+  detect thr=99.0 rev=False: 352475 components, 285173 with AREA>=19.0 (17s)
+  AKT: 281917 edges (28s)
+stage                     early
+real_frames               0-900
+synth_frames              0-598
+spots/frame real            407
+spots/frame synth           475
+area p50 real                52
+area p50 synth             51.4
+area p90 real               156
+area p90 synth              153
+disp p50 real            0.0967
+disp p50 synth            0.105
+disp p90 real             0.384
+disp p90 synth             0.38
+frac>99 real              0.131
+frac>99 synth             0.142
+peaks>40 real          1.08e+03
+peaks>40 synth              995
+p50 real                   46.2
+p50 synth                  45.7
+p95 real                    135
+p95 synth                   133
+hist L1 (8-level bins)    0.249
+true cells in view     2.52e+03
+acf synth {1: 0.998, 2: 0.995, 5: 0.984, 10: 0.951, 20: 0.846, 30: 0.71, 50: 0.421, 80: 0.137}
+[bench_full_s0] thr60
+  detect thr=60.0 rev=False: 140020 components, 122413 with AREA>=19.0 (34s)
+  AKT: 119547 edges (40s)
+  scored in 54s: {"DET_recall": 0.651, "DET_precision": 0.993, "LNK_acc": 0.966, "FOLLOW_tracklet": 0.224}
+[bench_full_s0] thr80
+  detect thr=80.0 rev=False: 173337 components, 147593 with AREA>=19.0 (19s)
+  AKT: 145072 edges (28s)
+  scored in 42s: {"DET_recall": 0.641, "DET_precision": 0.998, "LNK_acc": 0.974, "FOLLOW_tracklet": 0.248}
+[bench_full_s0] thr99
+  detect thr=99.0 rev=False: 184133 components, 152014 with AREA>=19.0 (15s)
+  AKT: 149971 edges (24s)
+  scored in 37s: {"DET_recall": 0.616, "DET_precision": 0.998, "LNK_acc": 0.98, "FOLLOW_tracklet": 0.26}
+[bench_full_s0] thr99_reversed
+  detect thr=99.0 rev=True: 184133 components, 152014 with AREA>=19.0 (16s)
+  AKT: 149953 edges (25s)
+  scored in 38s: {"DET_recall": 0.616, "DET_precision": 0.998, "LNK_acc": 0.98, "FOLLOW_tracklet": 0.264}
+[bench_early_s0] thr60
+  detect thr=60.0 rev=False: 295470 components, 256424 with AREA>=19.0 (26s)
+  AKT: 249810 edges (38s)
+  scored in 43s: {"DET_recall": 0.683, "DET_precision": 0.996, "LNK_acc": 0.953, "FOLLOW_tracklet": 0.203}
+[bench_early_s0] thr80
+  detect thr=80.0 rev=False: 374936 components, 314690 with AREA>=19.0 (21s)
+  AKT: 309891 edges (38s)
+  scored in 43s: {"DET_recall": 0.569, "DET_precision": 0.997, "LNK_acc": 0.98, "FOLLOW_tracklet": 0.25}
+[bench_early_s0] thr99
+  detect thr=99.0 rev=False: 352475 components, 285173 with AREA>=19.0 (17s)
+  AKT: 281917 edges (32s)
+  scored in 36s: {"DET_recall": 0.407, "DET_precision": 0.998, "LNK_acc": 0.989, "FOLLOW_tracklet": 0.227}
+[bench_early_s0] thr99_reversed
+  detect thr=99.0 rev=True: 352475 components, 285173 with AREA>=19.0 (17s)
+  AKT: 281912 edges (32s)
+  scored in 36s: {"DET_recall": 0.407, "DET_precision": 0.998, "LNK_acc": 0.989, "FOLLOW_tracklet": 0.228}
+
+### bench_full_s0 / all
+
+|                        |      thr60 |      thr80 |      thr99 |   thr99_reversed |
+|:-----------------------|-----------:|-----------:|-----------:|-----------------:|
+| n_spots                | 122413.000 | 147593.000 | 152014.000 |       152014.000 |
+| DET_recall             |      0.651 |      0.641 |      0.616 |            0.616 |
+| DET_recall_dim         |      0.611 |      0.562 |      0.515 |            0.515 |
+| DET_recall_bright      |      0.700 |      0.735 |      0.736 |            0.736 |
+| DET_recall_isolated    |      0.508 |      0.356 |      0.224 |            0.224 |
+| DET_recall_clustered   |      0.664 |      0.666 |      0.651 |            0.651 |
+| DET_precision          |      0.993 |      0.998 |      0.998 |            0.998 |
+| cells_per_spot         |     15.414 |     12.519 |     11.669 |           11.669 |
+| LNK_acc                |      0.966 |      0.974 |      0.980 |            0.980 |
+| LNK_acc_isolated       |      0.961 |      0.982 |      0.988 |            0.988 |
+| LNK_acc_clustered      |      0.966 |      0.973 |      0.980 |            0.980 |
+| LNK_acc_gap            |      0.533 |      0.632 |      0.698 |            0.707 |
+| LNK_follow_all         |      0.620 |      0.616 |      0.597 |            0.597 |
+| EDGE_P                 |      0.992 |      0.997 |      0.998 |            0.998 |
+| FOLLOW_tracklet        |      0.224 |      0.248 |      0.260 |            0.264 |
+| SWITCH_per100_tracklet |      3.431 |      2.620 |      1.969 |            1.969 |
+| IDF1_tracklet          |      0.077 |      0.093 |      0.095 |            0.095 |
+| FOLLOW_tree            |      0.224 |      0.249 |      0.260 |            0.264 |
+| VEL1_cov               |      0.622 |      0.619 |      0.599 |            0.599 |
+| VEL1_err_med           |      0.157 |      0.155 |      0.148 |            0.148 |
+| VEL5_cov               |      0.549 |      0.556 |      0.553 |            0.553 |
+| VEL5_err_med           |      0.080 |      0.074 |      0.069 |            0.069 |
+| VEL5_speed_ratio_med   |      0.852 |      0.914 |      0.932 |            0.932 |
+
+### bench_full_s0 / single
+
+|                        |     thr60 |     thr80 |     thr99 |   thr99_reversed |
+|:-----------------------|----------:|----------:|----------:|-----------------:|
+| n_spots                | 78167.000 | 98516.000 | 96218.000 |        96218.000 |
+| DET_recall             |     0.686 |     0.593 |     0.441 |            0.441 |
+| DET_recall_dim         |     0.591 |     0.387 |     0.221 |            0.221 |
+| DET_recall_bright      |     0.771 |     0.778 |     0.638 |            0.638 |
+| DET_recall_isolated    |     0.590 |     0.427 |     0.271 |            0.271 |
+| DET_recall_clustered   |     0.726 |     0.663 |     0.512 |            0.512 |
+| DET_precision          |     0.995 |     0.999 |     0.999 |            0.999 |
+| cells_per_spot         |     4.951 |     3.384 |     2.576 |            2.576 |
+| LNK_acc                |     0.951 |     0.977 |     0.988 |            0.988 |
+| LNK_acc_isolated       |     0.959 |     0.983 |     0.988 |            0.988 |
+| LNK_acc_clustered      |     0.948 |     0.975 |     0.987 |            0.988 |
+| LNK_acc_gap            |     0.470 |     0.658 |     0.774 |            0.780 |
+| LNK_follow_all         |     0.636 |     0.568 |     0.426 |            0.426 |
+| EDGE_P                 |     0.994 |     0.998 |     0.998 |            0.998 |
+| FOLLOW_tracklet        |     0.341 |     0.380 |     0.335 |            0.337 |
+| SWITCH_per100_tracklet |     4.907 |     2.338 |     1.273 |            1.215 |
+| IDF1_tracklet          |     0.234 |     0.287 |     0.279 |            0.278 |
+| FOLLOW_tree            |     0.342 |     0.382 |     0.338 |            0.338 |
+| VEL1_cov               |     0.639 |     0.572 |     0.431 |            0.431 |
+| VEL1_err_med           |     0.162 |     0.152 |     0.143 |            0.143 |
+| VEL5_cov               |     0.527 |     0.513 |     0.399 |            0.401 |
+| VEL5_err_med           |     0.087 |     0.077 |     0.071 |            0.071 |
+| VEL5_speed_ratio_med   |     0.904 |     0.928 |     0.956 |            0.958 |
+
+### bench_full_s0 / stream
+
+|                        |     thr60 |     thr80 |     thr99 |   thr99_reversed |
+|:-----------------------|----------:|----------:|----------:|-----------------:|
+| n_spots                | 28903.000 | 36150.000 | 42478.000 |        42478.000 |
+| DET_recall             |     0.641 |     0.623 |     0.583 |            0.583 |
+| DET_recall_dim         |     0.612 |     0.574 |     0.520 |            0.520 |
+| DET_recall_bright      |     0.711 |     0.739 |     0.734 |            0.734 |
+| DET_recall_isolated    |     0.400 |     0.254 |     0.152 |            0.152 |
+| DET_recall_clustered   |     0.652 |     0.640 |     0.603 |            0.603 |
+| DET_precision          |     0.987 |     0.995 |     0.998 |            0.998 |
+| cells_per_spot         |    22.080 |    17.006 |    13.506 |           13.506 |
+| LNK_acc                |     0.963 |     0.970 |     0.976 |            0.975 |
+| LNK_acc_isolated       |     0.961 |     0.977 |     0.985 |            0.986 |
+| LNK_acc_clustered      |     0.963 |     0.970 |     0.976 |            0.975 |
+| LNK_acc_gap            |     0.494 |     0.601 |     0.625 |            0.618 |
+| LNK_follow_all         |     0.607 |     0.596 |     0.559 |            0.559 |
+| EDGE_P                 |     0.986 |     0.994 |     0.997 |            0.997 |
+| FOLLOW_tracklet        |     0.314 |     0.335 |     0.340 |            0.347 |
+| SWITCH_per100_tracklet |     3.756 |     3.004 |     2.442 |            2.484 |
+| IDF1_tracklet          |     0.055 |     0.069 |     0.081 |            0.081 |
+| FOLLOW_tree            |     0.314 |     0.336 |     0.342 |            0.347 |
+| VEL1_cov               |     0.607 |     0.597 |     0.562 |            0.562 |
+| VEL1_err_med           |     0.186 |     0.185 |     0.186 |            0.186 |
+| VEL5_cov               |     0.521 |     0.524 |     0.504 |            0.504 |
+| VEL5_err_med           |     0.119 |     0.105 |     0.098 |            0.098 |
+| VEL5_speed_ratio_med   |     0.871 |     0.906 |     0.919 |            0.920 |
+
+### bench_full_s0 / cluster
+
+|                        |     thr60 |     thr80 |     thr99 |   thr99_reversed |
+|:-----------------------|----------:|----------:|----------:|-----------------:|
+| n_spots                | 15343.000 | 12927.000 | 13318.000 |        13318.000 |
+| DET_recall             |     0.644 |     0.674 |     0.713 |            0.713 |
+| DET_recall_dim         |     0.618 |     0.624 |     0.637 |            0.637 |
+| DET_recall_bright      |     0.667 |     0.716 |     0.778 |            0.778 |
+| DET_recall_isolated    |     0.212 |     0.106 |     0.071 |            0.071 |
+| DET_recall_clustered   |     0.654 |     0.687 |     0.727 |            0.727 |
+| DET_precision          |     0.998 |     0.998 |     1.000 |            1.000 |
+| cells_per_spot         |    56.117 |    69.656 |    71.450 |           71.450 |
+| LNK_acc                |     0.974 |     0.975 |     0.981 |            0.981 |
+| LNK_acc_isolated       |     0.987 |     0.986 |     0.983 |            0.983 |
+| LNK_acc_clustered      |     0.974 |     0.975 |     0.981 |            0.981 |
+| LNK_acc_gap            |     0.721 |     0.666 |     0.759 |            0.805 |
+| LNK_follow_all         |     0.623 |     0.652 |     0.696 |            0.696 |
+| EDGE_P                 |     0.998 |     0.998 |     1.000 |            1.000 |
+| FOLLOW_tracklet        |     0.342 |     0.352 |     0.390 |            0.413 |
+| SWITCH_per100_tracklet |     2.561 |     2.467 |     1.869 |            1.860 |
+| IDF1_tracklet          |     0.022 |     0.019 |     0.019 |            0.020 |
+| FOLLOW_tree            |     0.342 |     0.352 |     0.390 |            0.413 |
+| VEL1_cov               |     0.623 |     0.652 |     0.695 |            0.696 |
+| VEL1_err_med           |     0.138 |     0.138 |     0.130 |            0.130 |
+| VEL5_cov               |     0.566 |     0.587 |     0.642 |            0.642 |
+| VEL5_err_med           |     0.060 |     0.059 |     0.057 |            0.057 |
+| VEL5_speed_ratio_med   |     0.798 |     0.917 |     0.939 |            0.939 |
+
+### bench_early_s0 / all
+
+|                        |      thr60 |      thr80 |      thr99 |   thr99_reversed |
+|:-----------------------|-----------:|-----------:|-----------:|-----------------:|
+| n_spots                | 256424.000 | 314690.000 | 285173.000 |       285173.000 |
+| DET_recall             |      0.683 |      0.569 |      0.407 |            0.407 |
+| DET_recall_dim         |      0.562 |      0.316 |      0.164 |            0.164 |
+| DET_recall_bright      |      0.785 |      0.785 |      0.615 |            0.615 |
+| DET_recall_isolated    |      0.603 |      0.452 |      0.294 |            0.294 |
+| DET_recall_clustered   |      0.733 |      0.643 |      0.479 |            0.479 |
+| DET_precision          |      0.996 |      0.997 |      0.998 |            0.998 |
+| cells_per_spot         |      4.039 |      2.738 |      2.161 |            2.161 |
+| LNK_acc                |      0.953 |      0.980 |      0.989 |            0.989 |
+| LNK_acc_isolated       |      0.957 |      0.982 |      0.990 |            0.990 |
+| LNK_acc_clustered      |      0.951 |      0.979 |      0.988 |            0.988 |
+| LNK_acc_gap            |      0.463 |      0.648 |      0.747 |            0.749 |
+| LNK_follow_all         |      0.633 |      0.546 |      0.394 |            0.394 |
+| EDGE_P                 |      0.995 |      0.997 |      0.998 |            0.998 |
+| FOLLOW_tracklet        |      0.203 |      0.250 |      0.227 |            0.228 |
+| SWITCH_per100_tracklet |      4.718 |      2.052 |      1.139 |            1.141 |
+| IDF1_tracklet          |      0.223 |      0.272 |      0.253 |            0.255 |
+| FOLLOW_tree            |      0.205 |      0.252 |      0.230 |            0.230 |
+| VEL1_cov               |      0.639 |      0.552 |      0.400 |            0.400 |
+| VEL1_err_med           |      0.161 |      0.147 |      0.133 |            0.133 |
+| VEL5_cov               |      0.535 |      0.506 |      0.378 |            0.378 |
+| VEL5_err_med           |      0.089 |      0.077 |      0.070 |            0.070 |
+| VEL5_speed_ratio_med   |      0.831 |      0.848 |      0.882 |            0.883 |
+
+/home/stvngo/research/dicty-wt/03-synthetic/experiments/03-synthetic-benchmark-20261205-1552/runs/20261205-181553-baselines
