@@ -1,0 +1,25 @@
+[bench_early_s0] two-level min_area=300
+  detect: 3516 cluster objects, 1007941 cell spots in 4s
+  clusters: 181 lineages, 3336 overlap links
+  cell linking: 1001297 links in 40s
+  events: APPEAR 3705, LOST 3555, MOVIE_END 1701, MOVIE_START 1659, LEAVE 359, JOIN 330, ENTER_FOV 204, EXIT_FOV 203, CLUSTER_BIRTH 181, CLUSTER_DEATH 176, CLUSTER_MERGE 1
+  join validation: {'JOIN_n_matched': 308, 'JOIN_cell_in_cluster_after_5f': 0.9188311688311688, 'LOST_n_matched': 2607, 'LOST_cell_in_cluster_after_5f': 0.0019179133103183737, 'bench': 'bench_early_s0', 'min_area': 300, 'APPEAR': 3705, 'LOST': 3555, 'MOVIE_END': 1701, 'MOVIE_START': 1659, 'LEAVE': 359, 'JOIN': 330, 'ENTER_FOV': 204, 'EXIT_FOV': 203, 'CLUSTER_BIRTH': 181, 'CLUSTER_DEATH': 176, 'CLUSTER_MERGE': 1}
+[bench_early_s0] two-level min_area=1000
+  detect: 0 cluster objects, 1030312 cell spots in 3s
+  clusters: 0 lineages, 0 overlap links
+  cell linking: 1023901 links in 52s
+  events: APPEAR 3828, LOST 3663, MOVIE_END 1736, MOVIE_START 1723, ENTER_FOV 205, EXIT_FOV 205
+  join validation: {'JOIN_n_matched': 0, 'JOIN_cell_in_cluster_after_5f': nan, 'LOST_n_matched': 2695, 'LOST_cell_in_cluster_after_5f': 0.0, 'bench': 'bench_early_s0', 'min_area': 1000, 'APPEAR': 3828, 'LOST': 3663, 'MOVIE_END': 1736, 'MOVIE_START': 1723, 'ENTER_FOV': 205, 'EXIT_FOV': 205}
+[bench_full_s0] two-level min_area=300
+  detect: 23109 cluster objects, 520374 cell spots in 10s
+  clusters: 337 lineages, 22971 overlap links
+  cell linking: 514393 links in 23s
+  events: LOST 2810, APPEAR 2309, JOIN 1795, MOVIE_START 1681, LEAVE 748, CLUSTER_BIRTH 267, ENTER_FOV 207, CLUSTER_DEATH 196, CLUSTER_MERGE 129, EXIT_FOV 128, CLUSTER_SPLIT 70, MOVIE_END 35
+  join validation: {'JOIN_n_matched': 1383, 'JOIN_cell_in_cluster_after_5f': 0.8872017353579176, 'LOST_n_matched': 1862, 'LOST_cell_in_cluster_after_5f': 0.008592910848549946, 'bench': 'bench_full_s0', 'min_area': 300, 'LOST': 2810, 'APPEAR': 2309, 'JOIN': 1795, 'MOVIE_START': 1681, 'LEAVE': 748, 'CLUSTER_BIRTH': 267, 'ENTER_FOV': 207, 'CLUSTER_DEATH': 196, 'CLUSTER_MERGE': 129, 'EXIT_FOV': 128, 'CLUSTER_SPLIT': 70, 'MOVIE_END': 35}
+[bench_full_s0] two-level min_area=1000
+  detect: 7400 cluster objects, 625134 cell spots in 8s
+  clusters: 63 lineages, 7377 overlap links
+  cell linking: 618825 links in 29s
+  events: LOST 3637, APPEAR 2926, MOVIE_START 1745, JOIN 1183, LEAVE 420, ENTER_FOV 218, EXIT_FOV 137, MOVIE_END 81, CLUSTER_BIRTH 49, CLUSTER_DEATH 31, CLUSTER_MERGE 26, CLUSTER_SPLIT 14
+  join validation: {'JOIN_n_matched': 930, 'JOIN_cell_in_cluster_after_5f': 0.932258064516129, 'LOST_n_matched': 2510, 'LOST_cell_in_cluster_after_5f': 0.004780876494023904, 'bench': 'bench_full_s0', 'min_area': 1000, 'LOST': 3637, 'APPEAR': 2926, 'MOVIE_START': 1745, 'JOIN': 1183, 'LEAVE': 420, 'ENTER_FOV': 218, 'EXIT_FOV': 137, 'MOVIE_END': 81, 'CLUSTER_BIRTH': 49, 'CLUSTER_DEATH': 31, 'CLUSTER_MERGE': 26, 'CLUSTER_SPLIT': 14}
+wrote /home/stvngo/research/dicty/experiments/10-two-level-tracker-20261206-0414/runs/20261206-042127-synthetic

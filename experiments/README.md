@@ -37,6 +37,8 @@ output, which is good but **not ground truth**. "Beats" is therefore judged with
 | 06 | [new movies, TrackMate-equivalent](06-new-movies-trackmate-equivalent-20261205-1620/README.md) | done | 5_1 and 5_2 tracked (≈ 2–3.5 min each); 5_2 late frames need a normalized threshold |
 | 07 | [candidates scored against ground truth](07-candidates-on-synthetic-20261205-1840/README.md) | done | **LoG + AKT beats TrackMate on single cells**: IDF1 0.67 vs 0.28, switches 0.40 vs 1.27, velocity error 0.030 vs 0.071; hybrid B adds coverage in clusters |
 | 08 | [recommended trackers on the real movie](08-best-on-real-20261205-1910/README.md) | done | 6× more cells tracked with similar track lengths; same chemotaxis signal (frames 750–1600), far less noisy |
+| 09 | [review videos](09-review-videos-20261206/README.md) | done | every tracker drawn over all 4000 frames: full trails plus 300-frame fading trails, 10 videos each |
+| 10 | [two-level tracker](10-two-level-tracker-20261206-0414/README.md) | done | clusters are single TrackMate-identical contour objects, cells are tracked outside them, with explicit JOIN/LEAVE events (89–93% confirmed on synthetic data); fewest identity switches of all trackers |
 
 ## Conventions
 * Frames: `trial_5` CSVs and every replica output use **TrackMate's frame numbering on the time-reversed stack**
