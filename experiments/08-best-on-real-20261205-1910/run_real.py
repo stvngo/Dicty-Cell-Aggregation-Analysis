@@ -51,7 +51,7 @@ def cosines(spots, edges, dt=5):
 def tails(mov, frame, tr_list, names, center, half=64, L=40, path=None):
     fig, axs = plt.subplots(1, len(tr_list), figsize=(4.2 * len(tr_list), 4.4), dpi=110)
     cx, cy = center
-    for ax, (sp, ed), nm in zip(axs, tr_list, names):
+    for ax, (sp, ed), nm in zip(np.atleast_1d(axs), tr_list, names):
         ax.imshow(np.asarray(mov[frame]), cmap="gray", vmin=0, vmax=255)
         s = chains(sp[(sp.FRAME > frame - L) & (sp.FRAME <= frame)], ed)
         s = s[s.POSITION_X.between(cx - half, cx + half) & s.POSITION_Y.between(cy - half, cy + half)]
