@@ -1,0 +1,6 @@
+outs:
+- md5: d9d7413db9d1376dc7ae549e956e4d29.dir
+  size: 938503303
+  nfiles: 10
+  hash: md5
+  path: videos_fade

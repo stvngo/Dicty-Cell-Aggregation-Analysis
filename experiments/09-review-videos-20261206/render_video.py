@@ -7,6 +7,7 @@ usage: render_video.py MOVIE SPOTS EDGES OUT.mp4 --title "..." [--reversed] [--s
 Drawing: each link is drawn once, onto a persistent trail layer, at the (forward-time) frame where it
 ends; the trail layer is alpha-blended over the frame. Dots = spots that belong to a track, in the
 current frame. One colour per track (connected component of the link graph).
+--fade N: trails fade to 5% opacity N frames after being drawn (a moving "recent history" view).
 """
 import argparse, sys, time
 from pathlib import Path
@@ -31,6 +32,8 @@ def main():
     ap.add_argument("--title", default=""); ap.add_argument("--reversed", action="store_true")
     ap.add_argument("--scale", type=int, default=2); ap.add_argument("--fps", type=int, default=60)
     ap.add_argument("--alpha", type=float, default=0.75)
+    ap.add_argument("--fade", type=int, default=0,
+                    help="if > 0, trails decay to 5%% opacity this many frames after being drawn (0 = never fade)")
     a = ap.parse_args()
     t0 = time.time()
     mov = load_movie(a.movie); T, H, W = mov.shape
@@ -61,19 +64,35 @@ def main():
     SH = 4  # cv2 sub-pixel shift bits
     w = imageio.get_writer(a.out, fps=a.fps, codec="libx264", quality=7, pixelformat="yuv420p",
                            macro_block_size=16, ffmpeg_log_level="error")
+    fade = a.fade > 0
+    if fade:  # float layers that decay every frame; new links are drawn on fresh uint8 layers and composited
+        decay = 0.05 ** (1.0 / a.fade)
+        trail_f = np.zeros((H * s, W * s, 3), np.float32); mask_f = np.zeros((H * s, W * s), np.float32)
     for f in range(T):
+        if fade:
+            trail[:] = 0; mask[:] = 0
         for k in range(ebounds[f], ebounds[f + 1]):
             i, j = si[k], ti[k]
             p0 = (int(X[i] * (1 << SH)), int(Y[i] * (1 << SH))); p1 = (int(X[j] * (1 << SH)), int(Y[j] * (1 << SH)))
             c = tuple(int(v) for v in col[i])
             cv2.line(trail, p0, p1, c, 1, cv2.LINE_AA, SH); cv2.line(mask, p0, p1, 255, 1, cv2.LINE_AA, SH)
+        if fade:
+            nm = mask.astype(np.float32) / 255.0
+            mask_f *= decay
+            np.maximum(mask_f, nm, out=mask_f)
+            nm3 = nm[:, :, None]
+            trail_f[:] = trail_f * (1 - nm3) + trail.astype(np.float32) * nm3
         g = np.asarray(mov[f])
         if g.dtype != np.uint8:
             lo, hi = np.percentile(g, [1, 99.7]); g = np.clip((g - lo) / max(hi - lo, 1) * 255, 0, 255).astype(np.uint8)
         img = cv2.resize(g, (W * s, H * s), interpolation=cv2.INTER_NEAREST)
         img = np.repeat(img[:, :, None], 3, 2).astype(np.float32)
-        m = (mask.astype(np.float32) / 255.0 * a.alpha)[:, :, None]
-        out = (img * (1 - m) + trail.astype(np.float32) * m).astype(np.uint8)
+        if fade:
+            m = (mask_f * a.alpha)[:, :, None]
+            out = (img * (1 - m) + trail_f * m).astype(np.uint8)
+        else:
+            m = (mask.astype(np.float32) / 255.0 * a.alpha)[:, :, None]
+            out = (img * (1 - m) + trail.astype(np.float32) * m).astype(np.uint8)
         for k in sorder[sbounds[f]:sbounds[f + 1]]:
             cv2.circle(out, (int(X[k] * (1 << SH)), int(Y[k] * (1 << SH))), 2 << SH, tuple(int(v) for v in col[k]), -1, cv2.LINE_AA, SH)
         cv2.rectangle(out, (0, 0), (W * s, 30), (0, 0, 0), -1)
