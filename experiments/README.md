@@ -31,10 +31,12 @@ output, which is good but **not ground truth**. "Beats" is therefore judged with
 |---|---|---|---|
 | 01 | [TrackMate threshold-detector replica](01-trackmate-detector-replica-20261205-1515/README.md) | done | 557,430 / 557,431 reference spots reproduced exactly (46 s for 4000 frames) |
 | 02 | [Advanced Kalman Tracker replica](02-akt-replica-20261205-1540/README.md) | done | edge recall 99.994%, precision 99.996%, splits 3/3, tracklet IDF1 0.9965; inferred settings: gap closing off, merge/split 3 px |
-| 03 | synthetic benchmark with known truth (branch `exp/03-synthetic`) | running | simulator calibrated to the real movie, plus cell-level metrics |
+| 03 | [synthetic benchmark with known truth](03-synthetic-benchmark-20261205-1552/README.md) | done | simulator calibrated to the real movie; the "time convolution" is a 5×5 max filter plus a 51-frame box (fit on 5_1, r = 0.976) |
 | 04 | [alternative linkers on identical detections](04-alt-linkers-20261205-1600/README.md) | partial | all linkers agree with TM on ≥ 98% of (mostly trivial) links; ranking needs ground truth |
 | 05 | [detector alternatives](05-detectors-20261205-1610/README.md) | partial | threshold 99 misses dim cells and merges clusters; time convolution smears motion; c1 resolves single cells |
 | 06 | [new movies, TrackMate-equivalent](06-new-movies-trackmate-equivalent-20261205-1620/README.md) | done | 5_1 and 5_2 tracked (≈ 2–3.5 min each); 5_2 late frames need a normalized threshold |
+| 07 | [candidates scored against ground truth](07-candidates-on-synthetic-20261205-1840/README.md) | done | **LoG + AKT beats TrackMate on single cells**: IDF1 0.67 vs 0.28, switches 0.40 vs 1.27, velocity error 0.030 vs 0.071; hybrid B adds coverage in clusters |
+| 08 | [recommended trackers on the real movie](08-best-on-real-20261205-1910/README.md) | done | 6× more cells tracked with similar track lengths; same chemotaxis signal (frames 750–1600), far less noisy |
 
 ## Conventions
 * Frames: `trial_5` CSVs and every replica output use **TrackMate's frame numbering on the time-reversed stack**

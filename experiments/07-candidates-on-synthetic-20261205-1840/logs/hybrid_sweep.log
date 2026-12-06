@@ -1,0 +1,11 @@
+[bench_early_s0] TM_replica_thr99                29s DETrec=0.407 dim=0.164 P=0.998 c/spot=2.16 LNK=0.989 FOLLOW=0.227 SW/100=1.14 IDF1=0.253 VEL5cov=0.378 VEL5err=0.070
+[bench_early_s0] log_r3_q3+aktgap                43s DETrec=0.704 dim=0.499 P=0.983 c/spot=1.06 LNK=0.997 FOLLOW=0.496 SW/100=0.33 IDF1=0.581 VEL5cov=0.675 VEL5err=0.027
+[bench_early_s0] hybrid99_log_big500+aktgap      43s DETrec=0.704 dim=0.500 P=0.983 c/spot=1.06 LNK=0.997 FOLLOW=0.493 SW/100=0.37 IDF1=0.577 VEL5cov=0.674 VEL5err=0.027
+[bench_early_s0] hybrid99_log_big1000+aktgap     43s DETrec=0.704 dim=0.499 P=0.983 c/spot=1.06 LNK=0.997 FOLLOW=0.496 SW/100=0.33 IDF1=0.581 VEL5cov=0.675 VEL5err=0.027
+[bench_early_s0] hybrid99_log_big2000+aktgap     43s DETrec=0.704 dim=0.499 P=0.983 c/spot=1.06 LNK=0.997 FOLLOW=0.496 SW/100=0.33 IDF1=0.581 VEL5cov=0.675 VEL5err=0.027
+[bench_full_s0] TM_replica_thr99                22s DETrec=0.616 dim=0.515 P=0.998 c/spot=11.67 LNK=0.980 FOLLOW=0.260 SW/100=1.97 IDF1=0.095 VEL5cov=0.553 VEL5err=0.069
+[bench_full_s0] log_r3_q3+aktgap                34s DETrec=0.469 dim=0.411 P=0.970 c/spot=1.76 LNK=0.987 FOLLOW=0.228 SW/100=1.53 IDF1=0.286 VEL5cov=0.433 VEL5err=0.052
+[bench_full_s0] hybrid99_log_big500+aktgap      29s DETrec=0.672 dim=0.580 P=0.962 c/spot=3.45 LNK=0.980 FOLLOW=0.275 SW/100=2.10 IDF1=0.245 VEL5cov=0.602 VEL5err=0.056
+[bench_full_s0] hybrid99_log_big1000+aktgap     31s DETrec=0.653 dim=0.556 P=0.964 c/spot=3.09 LNK=0.980 FOLLOW=0.275 SW/100=2.10 IDF1=0.255 VEL5cov=0.587 VEL5err=0.057
+[bench_full_s0] hybrid99_log_big2000+aktgap     34s DETrec=0.595 dim=0.503 P=0.966 c/spot=2.53 LNK=0.978 FOLLOW=0.234 SW/100=2.30 IDF1=0.269 VEL5cov=0.531 VEL5err=0.057
+wrote /home/stvngo/research/dicty/experiments/07-candidates-on-synthetic-20261205-1840/runs/20261205-185417-cands
