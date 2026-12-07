@@ -125,10 +125,31 @@ follow the same curve at a lower level. Cluster merges peak around frame 1450. T
 around frame 1300 and then falls as the clusters coalesce. This matches the chemotactic episode seen in exp 08's
 cosine curve.
 
+### New movies 5_1 and 5_2 (`runs/*-5_{1,2}_timeconvol_A{300,1000}`, `run_new_movies.sh`)
+Same parameters as the original movie. **Not validated** on these movies: there is no reference or ground truth for them.
+
+| movie, cut-off | runtime | cluster objects / lineages (persistent) | cell spots / tracks | JOIN / LEAVE | cluster MERGE / SPLIT | track ends JOIN / LOST | touch-and-go |
+|---|---|---|---|---|---|---|---|
+| 5_1, ≥ 300 | 10.8 min | 20,337 / 460 (146) | 3.88 M / 17,708 | 1,684 / 1,405 | 131 / 108 | 9% / 88% | 0.4% |
+| 5_1, ≥ 1000 | 11.4 min | 5,454 / 71 (24) | 4.00 M / 17,760 | 1,014 / 822 | 33 / 26 | 6% / 92% | 0.2% |
+| 5_2, ≥ 300 | 5.4 min | 24,722 / 1,543 (213) | 6.21 M / 44,101 | 6,688 / 5,258 | 782 / 745 | 14% / 80% | 0.3% |
+| 5_2, ≥ 1000 | 5.7 min | 4,961 / 140 (38) | 6.36 M / 44,068 | 5,555 / 4,146 | 66 / 61 | 12% / 83% | 0.6% |
+
+What the videos show:
+* **5_1** (comet-like streaks from the time convolution): there are few aggregates, and cell tracks break even more
+  often (88–92% LOST).
+* **5_2, around frame 2000:** the bright **streams connect into branching networks**. At threshold 99, each network is
+  one "cluster", so in 5_2 a cluster can be a whole stream network rather than a compact mound. Cells moving along a
+  stream register as JOINs onto it.
+* **5_2, late frames: background brightening.** The largest "cluster" covers more than 10% of the field from frame ~3130
+  and more than 25% from frame ~3350. That cluster is background above 99 (`5_2_two_level_*` around frame 3900).
+  **Treat 5_2 after frame ~3100 as unreliable** until thresholds are normalised per frame.
+
 ### Screens and videos
 * `runs/*/panel_mf*.png`: contours with cluster IDs (dotted = transient), cell tails, and white rings for JOINs.
-* `videos/highdensity_two_level_A{300,1000}_fade300.mp4`: cluster contours with ID labels every frame, cell trails
-  fading over 300 frames, JOIN (white) / LEAVE (yellow) rings for 20 frames.
+* `videos/{highdensity,5_1,5_2}_two_level_A{300,1000}_fade900.mp4`: cluster contours with ID labels every frame,
+  cell trails fading over 900 frames (225 min; replaced the first 300-frame set), JOIN (white) / LEAVE (yellow) rings
+  for 20 frames. Mirrored on the private HF dataset under `videos_two_level/`.
 
 ## Recommendation
 * **`cluster_min_area = 300`** matches the user's view that an aggregate is one object. Medium aggregates are single
@@ -150,7 +171,7 @@ cosine curve.
 * **JOIN events are not ground-truth validated on real data.** Only the synthetic benchmark validates them. The
   cluster threshold of 99 is TrackMate's and was not tuned. On 5_2, which brightens late, it would need per-frame
   normalisation.
-* **Not run on 5_1, 5_2 or 31_2 yet.**
+* **Not run on 31_2**, because it has no time-convolved version.
 
 ## How to run
 ```bash
