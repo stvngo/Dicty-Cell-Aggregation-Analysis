@@ -331,7 +331,7 @@ def fig_surface(data: Path = DATA, trackers=None):
         ax.set_ylabel("cos θ", labelpad=5)
         ax.set_zlabel("observed / isotropic", labelpad=5)
         ax.set_title(TRACKERS[k].label, fontsize=10, loc="center")
-        ax.view_init(elev=30, azim=-125)
+        ax.view_init(elev=30, azim=55)  # rotated 180 deg about the vertical axis (was -125) at the user's request
         ax.set_zlim(0, 3.5)
         ax.set_xlim(0, N_FRAMES)
         ax.set_ylim(-1, 1)

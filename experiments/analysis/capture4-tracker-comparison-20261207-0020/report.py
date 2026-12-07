@@ -384,7 +384,7 @@ def _(mo):
     frames), for six trackers. **Height:** the ratio (1 = isotropic), clipped at 3.5. **Colour:** log₂ of the
     ratio on the same blue–grey–red scale as Fig. 4 (blue < 1, red > 1). **Flat grey area at height 0:** time
     bins with fewer than 30 samples (only two-level clusters ≥ 1000 px², before frame ~1250). The surface uses
-    its own `indexing="ij"` mesh with a shape check. It does not use `analysis/utils.plot_3d_distribution`, whose
+    its own `indexing="ij"` mesh with a shape check. **Viewpoint:** movie frame runs from 0 (right) to 4000 (front left); cos θ = −1 (toward the source) is at the back and +1 at the front. It does not use `analysis/utils.plot_3d_distribution`, whose
     surface mode transposed time and cosine before 2026-10-15.
 
     **Interpretation.** This view is for comparison with the 3D plots in edge-features-3. For every tracker a
