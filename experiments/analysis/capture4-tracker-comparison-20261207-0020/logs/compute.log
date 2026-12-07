@@ -1,0 +1,12 @@
+[replica] done in 16.5 s
+[trackmate] done in 16.9 s
+[2L300_clusters] done in 4.9 s
+[2L1000_clusters] done in 2.9 s
+[A] done in 35.4 s
+[B] done in 41.2 s
+[2L300_cells] done in 25.9 s
+[2L1000_cells] done in 28.2 s
+
+real	0m53.601s
+user	2m41.929s
+sys	0m2.837s

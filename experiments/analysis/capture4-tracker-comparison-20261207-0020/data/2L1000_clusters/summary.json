@@ -1,0 +1,45 @@
+{
+ "name": "2L1000_clusters",
+ "level": "cluster",
+ "source": "/home/stvngo/research/dicty/experiments/10-two-level-tracker-20261206-0414/runs/20261206-043240-timeconvol_A1000 (clusters.parquet, cluster_edges.parquet)",
+ "n_persistent_objects": 15452,
+ "n_spots": 15839,
+ "n_edges": 15768,
+ "n_chains_ge2": 122,
+ "n_dt5_pairs": 15248,
+ "edge": {
+  "n": 15768,
+  "frac_zero": 0.04908675799086758,
+  "frac_gap_gt1": 0.0,
+  "early_0_300": {
+   "n_nonzero": 32,
+   "p_cos_lt_m095": 0.09375,
+   "p_cos_gt_095": 0.0625,
+   "mean_cos": -0.16593305565268524
+  },
+  "median_speed_um_min_by_window": {
+   "0-700": 2.8526020412647144,
+   "750-1600": 3.3179300484683925,
+   "1600-4000": 1.5245963263800815,
+   "all": 1.740417353488911
+  }
+ },
+ "dt5": {
+  "n": 15248,
+  "frac_zero": 0.00019674711437565583,
+  "frac_gap_gt1": 0.0,
+  "early_0_300": {
+   "n_nonzero": 28,
+   "p_cos_lt_m095": 0.10714285714285714,
+   "p_cos_gt_095": 0.03571428571428571,
+   "mean_cos": -0.41022330520581246
+  },
+  "median_speed_um_min_by_window": {
+   "0-700": 14.639913378772604,
+   "750-1600": 3.0632559803249753,
+   "1600-4000": 1.0647377637615456,
+   "all": 1.34637064534783
+  }
+ },
+ "runtime_s": 2.9
+}
