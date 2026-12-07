@@ -1,0 +1,16 @@
+timeconvol / trackerA_abs: overall support 0.634, per-frame null p95 median 5.01
+                      spots  dic_supported
+CAT                                       
+flicker (<5 frames)      57          0.596
+long (>=200), moving  45359          0.608
+long, stationary       1740          0.270
+medium (20-199)       19250          0.726
+short (5-19)            546          0.701
+                                         filter  spots_removed  removed_dic_supported  kept_dic_supported  tracks_removed
+                                 min duration 5          0.001                  0.596               0.634           0.242
+                                min duration 10          0.003                  0.622               0.634           0.249
+                                min duration 20          0.009                  0.692               0.634           0.268
+                     mean_QUALITY >= p10 (6.16)          0.011                  0.543               0.635           0.271
+                    mean_QUALITY >= p25 (10.03)          0.052                  0.557               0.638           0.359
+                                 not stationary          0.026                  0.270               0.644           0.253
+duration 10 + mean_QUALITY p10 + not stationary          0.039                  0.367               0.645           0.291

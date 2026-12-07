@@ -1,0 +1,16 @@
+timeconvol / replica: overall support 0.452, per-frame null p95 median 8.27
+                      spots  dic_supported
+CAT                                       
+flicker (<5 frames)      43          0.256
+long (>=200), moving   6274          0.539
+long, stationary        287          0.139
+medium (20-199)        4402          0.358
+short (5-19)            231          0.294
+                                         filter  spots_removed  removed_dic_supported  kept_dic_supported  tracks_removed
+                                 min duration 5          0.004                  0.256               0.453           0.397
+                                min duration 10          0.011                  0.271               0.454           0.409
+                                min duration 20          0.024                  0.288               0.456           0.435
+                    mean_QUALITY >= p10 (21.67)          0.011                  0.136               0.455           0.409
+                    mean_QUALITY >= p25 (25.57)          0.043                  0.167               0.465           0.461
+                                 not stationary          0.026                  0.139               0.460           0.398
+duration 10 + mean_QUALITY p10 + not stationary          0.044                  0.167               0.465           0.430

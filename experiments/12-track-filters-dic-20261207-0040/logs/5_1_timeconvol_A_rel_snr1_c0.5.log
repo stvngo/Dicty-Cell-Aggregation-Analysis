@@ -1,0 +1,16 @@
+5_1_timeconvol / A_rel_snr1_c0.5: overall support 0.375, per-frame null p95 median 3.92
+                      spots  dic_supported
+CAT                                       
+flicker (<5 frames)     114          0.132
+long (>=200), moving  78918          0.442
+long, stationary       3614          0.314
+medium (20-199)       34623          0.233
+short (5-19)            841          0.196
+                                     filter  spots_removed  removed_dic_supported  kept_dic_supported  tracks_removed
+                             min duration 5          0.001                  0.132               0.375           0.300
+                            min duration 10          0.003                  0.168               0.375           0.305
+                            min duration 20          0.008                  0.188               0.376           0.320
+                     mean_SNR >= p10 (1.10)          0.007                  0.138               0.376           0.316
+                     mean_SNR >= p25 (1.22)          0.034                  0.123               0.384           0.378
+                             not stationary          0.031                  0.314               0.377           0.307
+duration 10 + mean_SNR p10 + not stationary          0.039                  0.278               0.379           0.332

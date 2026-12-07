@@ -39,6 +39,9 @@ output, which is good but **not ground truth**. "Beats" is therefore judged with
 | 08 | [recommended trackers on the real movie](08-best-on-real-20261205-1910/README.md) | done | 6× more cells tracked with similar track lengths; same chemotaxis signal (frames 750–1600), far less noisy; also run on 5_1, 5_2 and 31_2 (unvalidated; 31_2's bright background lets LoG pick up texture) |
 | 09 | [review videos](09-review-videos-20261206/README.md) | done | every tracker over every frame of every movie: 13 full-trail and 13 fading-trail (900 frames) videos |
 | 10 | [two-level tracker](10-two-level-tracker-20261206-0414/README.md) | done | clusters are single TrackMate-identical contour objects, cells are tracked outside them, with explicit JOIN/LEAVE events (89–93% confirmed on synthetic data); fewest identity switches of all trackers; run on Capture 4, 5_1, 5_2 and 31_2 |
+| 11 | [background-relative detection](11-background-relative-detection-20261207-0018/README.md) | done | relative cutoffs AND the floor of 40 fix raised/drifting backgrounds: DIC support reaches the replica on 5_2 (42%) and 31_2 (57%) with 31–40% fewer spots, equal to Tracker A elsewhere; costs dim cells in the dense carpet; late 5_2 unsolved |
+| 12 | [track filters + DIC/brightfield check](12-track-filters-dic-20261207-0040/README.md) | done | DIC and c1 give an independent real-data test (replica ceiling ~55–60%); flicker and weak tracks are noise; stationary tracks are half real (flag, don't delete); duration/quality filters are cheap but not the fix |
+| A1 | [Capture 4 tracker comparison](analysis/capture4-tracker-comparison-20261207-0020/README.md) | done | all trackers show the same chemotactic episode (frames ~750–1600), no early −1 bias; cells peak at ~1000, clusters later and stronger; MSD, NN distance, speeds compared |
 
 ## Conventions
 * Frames: `trial_5` CSVs and every replica output use **TrackMate's frame numbering on the time-reversed stack**

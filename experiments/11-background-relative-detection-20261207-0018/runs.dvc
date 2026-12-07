@@ -1,0 +1,6 @@
+outs:
+- md5: d94f7e744b03b29b219798fee5295461.dir
+  size: 4568006626
+  nfiles: 146
+  hash: md5
+  path: runs
