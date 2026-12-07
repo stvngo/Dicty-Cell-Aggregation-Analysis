@@ -97,7 +97,8 @@ def main():
     ax[1].set_xlabel("movie frame (forward)"); ax[1].legend(fontsize=8)
     fig.suptitle(f"{a.movie}: two-level tracker (cluster >= {a.min_area} px)"); fig.tight_layout(); fig.savefig(out / "events_vs_time.png"); plt.close(fig)
     for f, c in [(600, (256, 256)), (1000, (300, 250)), (1300, (300, 250)), (2000, (256, 256)), (3000, (256, 256))]:
-        panel(mov, res, f, c, out / f"panel_mf{f}.png")
+        if f < T:  # some movies are shorter (31_2: 2964 frames)
+            panel(mov, res, f, c, out / f"panel_mf{f}.png")
     log(f"wrote {out}")
 
 

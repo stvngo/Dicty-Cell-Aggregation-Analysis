@@ -37,6 +37,7 @@ MOVIES = {
     "5_2_timeconvol": ("5_2_time_convolution.tif", "movie 5_2 time-convolved"),
     "31_2": ("31_2.tif", "movie 31_2 fluorescence"),
     "31_2_dic": ("31_2_DIC.tif", "movie 31_2 DIC"),
+    "31_2_timeconvol": ("31_2_time_convolution.tif", "movie 31_2 time-convolved (added 2026-12-06)"),
 }
 
 UM_PER_PX = 3.731309
