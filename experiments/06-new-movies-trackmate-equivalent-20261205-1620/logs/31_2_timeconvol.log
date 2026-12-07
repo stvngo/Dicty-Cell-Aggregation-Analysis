@@ -1,0 +1,9 @@
+  kalman frame 500: active filters 97, edges 13985, 1s
+  kalman frame 1000: active filters 204, edges 74354, 4s
+  kalman frame 1500: active filters 301, edges 175152, 9s
+  kalman frame 2000: active filters 396, edges 334504, 15s
+  kalman frame 2500: active filters 391, edges 514097, 23s
+  kalman stage: 682109 edges in 30s
+  segment stage: 3734 segments, 20 candidates
+  segment stage: 20 edges, total 32s
+31_2_timeconvol detect 83s track 32s {'n_spots': 686586, 'n_edges': 682129, 'frac_spots_linked': 0.998917834036814, 'n_tracklets(>=2)': 3754, 'tracklet_len_mean(frames, per detection)': 923.2484845307071, 'tracklet_len_median(frames, per detection)': 865.0, 'n_merges': 20, 'n_splits': 0, 'edges_gap>1': 4190, 'link_len_p50': 0.0, 'link_len_p99': 1.0235816316536848, 'link_len_max': 20.398262489458126, 'frac_zero_length_links': 0.5567260738071538}

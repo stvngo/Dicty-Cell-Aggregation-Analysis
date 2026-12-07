@@ -1,7 +1,7 @@
 # Tracking experiments
 
 The goal is a **native (Python) tracker that reproduces, then beats, the TrackMate Advanced Kalman Tracker (AKT)
-pipeline** behind trial_5. It is then applied to the new movies (5_1, 5_2, 31_2). The reference is the trial_5 TrackMate
+pipeline** behind trial_5. It is then applied to the new movies (5_1, 5_2 and, since 2026-12-06, 31_2). The reference is the trial_5 TrackMate
 output, which is good but **not ground truth**. "Beats" is therefore judged with evidence that doesn't depend on it
 (see the experiments below).
 
@@ -34,11 +34,11 @@ output, which is good but **not ground truth**. "Beats" is therefore judged with
 | 03 | [synthetic benchmark with known truth](03-synthetic-benchmark-20261205-1552/README.md) | done | simulator calibrated to the real movie; the "time convolution" is a 5×5 max filter plus a 51-frame box (fit on 5_1, r = 0.976) |
 | 04 | [alternative linkers on identical detections](04-alt-linkers-20261205-1600/README.md) | partial | all linkers agree with TM on ≥ 98% of (mostly trivial) links; ranking needs ground truth |
 | 05 | [detector alternatives](05-detectors-20261205-1610/README.md) | partial | threshold 99 misses dim cells and merges clusters; time convolution smears motion; c1 resolves single cells |
-| 06 | [new movies, TrackMate-equivalent](06-new-movies-trackmate-equivalent-20261205-1620/README.md) | done | 5_1 and 5_2 tracked (≈ 2–3.5 min each); 5_2 late frames need a normalized threshold |
+| 06 | [new movies, TrackMate-equivalent](06-new-movies-trackmate-equivalent-20261205-1620/README.md) | done | 5_1, 5_2 and 31_2 tracked (≈ 2–3.5 min each); 5_2 late frames need a normalized threshold; 31_2 has 2964 frames |
 | 07 | [candidates scored against ground truth](07-candidates-on-synthetic-20261205-1840/README.md) | done | **LoG + AKT beats TrackMate on single cells**: IDF1 0.67 vs 0.28, switches 0.40 vs 1.27, velocity error 0.030 vs 0.071; hybrid B adds coverage in clusters |
-| 08 | [recommended trackers on the real movie](08-best-on-real-20261205-1910/README.md) | done | 6× more cells tracked with similar track lengths; same chemotaxis signal (frames 750–1600), far less noisy |
-| 09 | [review videos](09-review-videos-20261206/README.md) | done | every tracker drawn over all 4000 frames: full trails plus 300-frame fading trails, 10 videos each |
-| 10 | [two-level tracker](10-two-level-tracker-20261206-0414/README.md) | done | clusters are single TrackMate-identical contour objects, cells are tracked outside them, with explicit JOIN/LEAVE events (89–93% confirmed on synthetic data); fewest identity switches of all trackers |
+| 08 | [recommended trackers on the real movie](08-best-on-real-20261205-1910/README.md) | done | 6× more cells tracked with similar track lengths; same chemotaxis signal (frames 750–1600), far less noisy; also run on 5_1, 5_2 and 31_2 (unvalidated; 31_2's bright background lets LoG pick up texture) |
+| 09 | [review videos](09-review-videos-20261206/README.md) | done | every tracker over every frame of every movie: 13 full-trail and 13 fading-trail (900 frames) videos |
+| 10 | [two-level tracker](10-two-level-tracker-20261206-0414/README.md) | done | clusters are single TrackMate-identical contour objects, cells are tracked outside them, with explicit JOIN/LEAVE events (89–93% confirmed on synthetic data); fewest identity switches of all trackers; run on Capture 4, 5_1, 5_2 and 31_2 |
 
 ## Conventions
 * Frames: `trial_5` CSVs and every replica output use **TrackMate's frame numbering on the time-reversed stack**

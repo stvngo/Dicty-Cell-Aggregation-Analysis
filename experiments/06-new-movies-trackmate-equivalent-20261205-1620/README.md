@@ -13,11 +13,15 @@ for trial_5) applied to the new time-convolved movies. Outputs are in `runs/<mov
 |---|---|---|---|---|---|---|---|---|
 | 5_1_time_convolution | 4000 | 1.11 M | 7,350 | 618 | 57% | 45 / 3 | 31 | 91 s + 46 s |
 | 5_2_time_convolution | 4000 | 1.16 M | 17,205 | 306 | 43% | 330 / 68 | 146 | 163 s + 51 s |
+| 31_2_time_convolution (added 2026-12-06) | **2964** | 0.69 M | 3,754 | 865 | 56% | 20 / 0 | 20 | 83 s + 32 s |
 
 ## Caveats
 * **5_2 brightens late in the movie.** At frame 3999 the median intensity is 94 and 38% of pixels exceed 99. A fixed
   threshold of 99 then segments background, which explains its many merges and long links. That segment needs a
   per-frame (normalized) threshold.
-* Movie **31_2** has no time-convolved version. Making one needs the convolution kernel used for the others (unknown;
-  exp 03 estimates it from temporal autocorrelation). Ask the user.
-* All format checks passed: 4000 × 512 × 512; raw uint16; time-convolved uint8 with PackBits compression.
+* **31_2** (time-convolved version received 2026-12-06; run via `../scripts/run_31_2.sh`) is shorter: its raw, DIC and
+  time-convolved stacks all have **2964 frames** (~12.4 h). Its brightness is stable: median intensity 36–58, and 5–8% of
+  pixels above 99 throughout. It is a lower-density movie, with sparse single cells for most of it and streams forming
+  late, so the replica tracks only about 230 objects per frame.
+* All format checks passed: 512 × 512 frames (4000 for 5_1/5_2, 2964 for 31_2); raw uint16; time-convolved uint8 with
+  PackBits compression.

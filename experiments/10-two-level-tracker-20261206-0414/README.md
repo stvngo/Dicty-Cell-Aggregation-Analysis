@@ -125,7 +125,7 @@ follow the same curve at a lower level. Cluster merges peak around frame 1450. T
 around frame 1300 and then falls as the clusters coalesce. This matches the chemotactic episode seen in exp 08's
 cosine curve.
 
-### New movies 5_1 and 5_2 (`runs/*-5_{1,2}_timeconvol_A{300,1000}`, `run_new_movies.sh`)
+### New movies 5_1, 5_2 and 31_2 (`runs/*-{5_1,5_2,31_2}_timeconvol_A{300,1000}`, `run_new_movies.sh`, `../scripts/run_31_2.sh`)
 Same parameters as the original movie. **Not validated** on these movies: there is no reference or ground truth for them.
 
 | movie, cut-off | runtime | cluster objects / lineages (persistent) | cell spots / tracks | JOIN / LEAVE | cluster MERGE / SPLIT | track ends JOIN / LOST | touch-and-go |
@@ -134,6 +134,8 @@ Same parameters as the original movie. **Not validated** on these movies: there 
 | 5_1, ≥ 1000 | 11.4 min | 5,454 / 71 (24) | 4.00 M / 17,760 | 1,014 / 822 | 33 / 26 | 6% / 92% | 0.2% |
 | 5_2, ≥ 300 | 5.4 min | 24,722 / 1,543 (213) | 6.21 M / 44,101 | 6,688 / 5,258 | 782 / 745 | 14% / 80% | 0.3% |
 | 5_2, ≥ 1000 | 5.7 min | 4,961 / 140 (38) | 6.36 M / 44,068 | 5,555 / 4,146 | 66 / 61 | 12% / 83% | 0.6% |
+| 31_2, ≥ 300 | 3.3 min | 13,924 / 209 (93) | 3.83 M / 27,460 | 1,320 / 930 | 69 / 44 | 5% / 91% | 0.2% |
+| 31_2, ≥ 1000 | 3.8 min | 3,708 / 35 (16) | 3.91 M / 27,509 | 825 / 523 | 4 / 6 | 3% / 93% | 0.4% |
 
 What the videos show:
 * **5_1** (comet-like streaks from the time convolution): there are few aggregates, and cell tracks break even more
@@ -144,10 +146,16 @@ What the videos show:
 * **5_2, late frames: background brightening.** The largest "cluster" covers more than 10% of the field from frame ~3130
   and more than 25% from frame ~3350. That cluster is background above 99 (`5_2_two_level_*` around frame 3900).
   **Treat 5_2 after frame ~3100 as unreliable** until thresholds are normalised per frame.
+* **31_2** (2964 frames, added 2026-12-06) is a lower-density movie.
+    * Mostly sparse single cells. Streams and clusters form only late (frame ~2500 on), at the top-right and bottom-left.
+    * Few cluster events: 69 merges / 44 splits at ≥ 300 px.
+    * Its background stays at ~39, at the LoG intensity floor, so in late frames many cell dots sit on background
+      texture (65% of LoG spots within 15 grey levels of background at frame 2900; exp 08). The cluster level is
+      unaffected, but late cell tracks and the LOST fraction (91–93%) are inflated.
 
 ### Screens and videos
 * `runs/*/panel_mf*.png`: contours with cluster IDs (dotted = transient), cell tails, and white rings for JOINs.
-* `videos/{highdensity,5_1,5_2}_two_level_A{300,1000}_fade900.mp4`: cluster contours with ID labels every frame,
+* `videos/{highdensity,5_1,5_2,31_2}_two_level_A{300,1000}_fade900.mp4`: cluster contours with ID labels every frame,
   cell trails fading over 900 frames (225 min; replaced the first 300-frame set), JOIN (white) / LEAVE (yellow) rings
   for 20 frames. Mirrored on the private HF dataset under `videos_two_level/`.
 
@@ -171,7 +179,8 @@ What the videos show:
 * **JOIN events are not ground-truth validated on real data.** Only the synthetic benchmark validates them. The
   cluster threshold of 99 is TrackMate's and was not tuned. On 5_2, which brightens late, it would need per-frame
   normalisation.
-* **Not run on 31_2**, because it has no time-convolved version.
+* **The LoG intensity floor (40) is absolute.** On movies with a bright background (31_2) it admits background texture.
+  A floor relative to each frame's background is the next fix.
 
 ## How to run
 ```bash
