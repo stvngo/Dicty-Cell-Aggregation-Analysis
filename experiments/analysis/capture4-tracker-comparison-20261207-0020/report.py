@@ -173,14 +173,75 @@ def _(S, T, md_table, mo):
       Zero-length displacements have no direction and are excluded from every cosine and angle statistic.
     * **Binning.** Each velocity sample is placed at the time midpoint of its two spots and binned into
       **50-frame bins (12.5 min)**. Bins with fewer than 30 samples are not drawn.
-    * **Isotropic reference.** For uniformly random directions, cos θ has an arcsine density
-      1/(π√(1 − c²)) that diverges at ±1, and P(cos θ < −0.95) = P(cos θ > +0.95) = arccos(0.95)/π = 0.101.
+    * **Isotropic reference.** The "random direction" baseline used by Figs. 2, 4, 5 and 13 (for example the
+      value 0.101) is defined and derived in the box **"The isotropic baseline"** right below.
     * **Movie phases.** Frames 0–700 (pre-aggregation), **750–1600 (chemotactic episode)**, 1600–4000 (late
       aggregates).
 
     All figures below are drawn live from `data/` by `plots_report.py`. Static copies are in `figures_report/`.
     """
     )
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### The isotropic baseline: what "0.101" and "observed ÷ isotropic" mean
+
+    This is a different calculation from the earlier notebooks (`edge-features-3` plotted raw counts per cosine
+    bin). Here every cosine statistic is compared with what **randomly directed motion** would give.
+
+    **Physics.** *Dictyostelium* aggregation is driven by relayed cAMP waves that travel **outward** from the
+    aggregation centre. Cells chemotax **up** the cAMP gradient, i.e. **against** the direction the wave travels.
+    So the angle θ between a cell's displacement $\mathbf{v}$ and the wave direction $\hat{\mathbf{w}}$ measures
+    chemotaxis:
+
+    $$c \;=\; \cos\theta \;=\; \hat{\mathbf{v}}\cdot\hat{\mathbf{w}}, \qquad c=-1 \;\Rightarrow\; \text{moving straight toward the source.}$$
+
+    **Null hypothesis: no chemotaxis.** If motion has no preferred direction (it is *isotropic*), the angle is
+    uniform, $\theta \sim \mathrm{Uniform}[0, 2\pi)$. Each value of $c$ comes from two angles ($\pm\theta$) and
+    $|dc/d\theta| = |\sin\theta| = \sqrt{1-c^2}$, so the density of $c$ is the **arcsine density**
+
+    $$p_{\mathrm{iso}}(c) \;=\; 2\cdot\frac{1}{2\pi}\cdot\frac{1}{\sqrt{1-c^2}} \;=\; \frac{1}{\pi\sqrt{1-c^2}}, \qquad -1<c<1 .$$
+
+    It diverges at $c=\pm 1$: a randomly oriented vector spends more of its rotation nearly parallel to an axis than
+    across it. **Random motion therefore piles up at both $-1$ and $+1$.** This is why raw cosine histograms show
+    peaks at $\pm1$ even without any chemotaxis, and it explains the earlier "early −1 peak".
+
+    **Tail probability (Fig. 2).** The chance of moving within an angle $\arccos a$ of the source direction, on
+    either side, is
+
+    $$P_{\mathrm{iso}}(c<-a) \;=\; P_{\mathrm{iso}}(c>+a) \;=\; \frac{\arccos a}{\pi}.$$
+
+    For $a = 0.95$: $\arccos 0.95 = 0.3176\ \mathrm{rad} = 18.2^\circ$, a window of $2\times18.2^\circ = 36.4^\circ$
+    out of $360^\circ$, so **$P = 0.101$**. Fig. 2 plots the observed $f_-(t)=P(c<-0.95)$ and
+    $f_+(t)=P(c>+0.95)$ per time bin against this value:
+
+    * $f_- \approx f_+ \approx 0.101$: no directional bias (random motion);
+    * **$f_- > 0.101 > f_+$: biased motion toward the source = chemotaxis.**
+
+    **Bin probability and the ratio (Figs. 4, 5).** Under isotropy, a cosine bin $[c_1, c_2]$ holds the fraction
+
+    $$q_{\mathrm{iso}}[c_1, c_2] \;=\; \frac{\arccos c_1 - \arccos c_2}{\pi}.$$
+
+    With $n_{t,j}$ samples in time bin $t$ and cosine bin $j$, and $N_t$ samples in time bin $t$, the plotted ratio
+    is
+
+    $$R_{t,j} \;=\; \frac{n_{t,j}/N_t}{q_{\mathrm{iso}}[c_j, c_{j+1}]},$$
+
+    so $R=1$ is random motion. Fig. 4 shows $\log_2 R$ (white = random, red = excess, blue = deficit) and Fig. 5
+    shows $R$ as a surface. Dividing by $q_{\mathrm{iso}}$ removes the arcsine pile-up, so only departures from
+    randomness remain.
+
+    **Mean cosine (Fig. 1).** Under isotropy $\langle c\rangle = \int_{-1}^{1} c\,p_{\mathrm{iso}}(c)\,dc = 0$. A
+    negative mean cosine is net motion toward the source; $-\langle\cos\theta\rangle$ plays the role of a
+    chemotaxis index.
+
+    **Caveats.** (i) $\hat{\mathbf{w}}$ is fixed for the whole movie, while the real wave direction rotates.
+    (ii) The baseline assumes a continuous angle. Per-edge steps of a few pixels prefer the pixel axes slightly
+    (Fig. 13: per-edge $P(|c|>0.95) \approx 0.095$ instead of 0.101). At $\Delta t = 5$ frames, directions are
+    isotropic within about ±10%.
+    """)
 
 
 @app.cell(hide_code=True)
