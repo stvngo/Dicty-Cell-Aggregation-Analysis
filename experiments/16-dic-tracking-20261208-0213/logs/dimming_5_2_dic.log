@@ -1,0 +1,8 @@
+{'movie': '5_2_dic', 'k_late_over_early_background': 0.8330005871990604, 'rel_sigma_t_early': 0.014564656340165459, 'rel_sigma_t_late': 0.011354898212463585, 'sim': {'FRAME': 600.0, 'n_orig': 1218.0, 'n_dimmed': 1218.0, 'recovered_within_1px': 1.0, 'median_shift_px': 6.224399537706385e-07, 'snr_ratio_median': 1.0000004172325134, 'added_noise_sigma': 0.0}}
+   FRAME  n_orig  n_dimmed  recovered_within_1px  median_shift_px  snr_ratio_median  added_noise_sigma
+0    200     884       884                   1.0              0.0               1.0                0.0
+1    360     986       986                   1.0              0.0               1.0                0.0
+2    520    1194      1194                   1.0              0.0               1.0                0.0
+3    680    1170      1170                   1.0              0.0               1.0                0.0
+4    840    1344      1344                   1.0              0.0               1.0                0.0
+5   1000    1730      1730                   1.0              0.0               1.0                0.0

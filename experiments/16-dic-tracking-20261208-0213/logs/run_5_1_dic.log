@@ -1,0 +1,13 @@
+  detect: 22016 cluster objects, 6815514 cell spots
+  clusters: 866 lineages, 21755 overlap links
+  cell linking: 6746307 links in 314s
+  events: APPEAR 37535, LOST 32560, JOIN 4077, ENTER_FOV 3376, LEAVE 2828, MOVIE_START 2769, EXIT_FOV 2582, MOVIE_END 725, CLUSTER_BIRTH 579, CLUSTER_DEATH 546, CLUSTER_MERGE 314, CLUSTER_SPLIT 287
+tracked in 1137s
+   tracks     frames  median_um_min  p90_um_min        n
+0  exp 16     0-1333          1.491       4.359  3351416
+1  exp 16  1333-2666          1.836       6.361  1639442
+2  exp 16  2666-4000          0.789       6.832   740803
+3  exp 14     0-1333          1.451       4.143  2752794
+4  exp 14  1333-2666          1.921       6.628  1632696
+5  exp 14  2666-4000          0.896       7.005   900629
+{'movie': '5_1_dic', 'seconds': 1176.2387261390686, 'exp14_run': '/home/stvngo/research/dicty/experiments/14-brightfield-detection-20261207-0225/runs/20261207-134818-5_1_timeconvol', 'cells': {'n_spots': 6815514, 'n_edges': 6746307, 'frac_spots_linked': 0.9934809025408795, 'n_tracklets(>=2)': 98258, 'tracklet_len_mean(frames, per detection)': 357.7384647731631, 'tracklet_len_median(frames, per detection)': 198.0, 'n_merges': 21732, 'n_splits': 15168, 'edges_gap>1': 278847, 'link_len_p50': 0.14387355650013378, 'link_len_p99': 3.0778159369412563, 'link_len_max': 160.6618076759367, 'frac_zero_length_links': 0.045314421653209674}, 'cell_spots_by_rule': {'spatial': 5714817, 'temporal': 1100697}, 'cluster_objects': 22016, 'cluster_lineages': 866, 'persistent_cluster_lineages': 141, 'events': {'APPEAR': 37535, 'LOST': 32560, 'JOIN': 4077, 'ENTER_FOV': 3376, 'LEAVE': 2828, 'MOVIE_START': 2769, 'EXIT_FOV': 2582, 'MOVIE_END': 725, 'CLUSTER_BIRTH': 579, 'CLUSTER_DEATH': 546, 'CLUSTER_MERGE': 314, 'CLUSTER_SPLIT': 287}, 'tracks': 30219, 'stationary_tracks': 405, 'stationary_spot_frac': 0.027654217205726174}

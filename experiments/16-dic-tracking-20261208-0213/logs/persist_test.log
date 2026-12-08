@@ -1,0 +1,32 @@
+{'movie': '5_2_dic', 'frames': '350-449', 'variant': 'spatial (exp 14)', 'spots_per_frame': 1077.41, 'kept_per_frame_tracks>=10': np.float64(1033.41), 'frac_kept': 0.9591613220593832}
+{'movie': '5_2_dic', 'frames': '350-449', 'variant': 'temporal snr2.5 dark1.5', 'spots_per_frame': 4423.12, 'kept_per_frame_tracks>=10': np.float64(4375.91), 'frac_kept': 0.9893265387328402}
+{'movie': '5_2_dic', 'frames': '350-449', 'variant': 'temporal snr4 dark3', 'spots_per_frame': 4280.16, 'kept_per_frame_tracks>=10': np.float64(4230.33), 'frac_kept': 0.9883579118537624}
+{'movie': '5_2_dic', 'frames': '1850-1949', 'variant': 'spatial (exp 14)', 'spots_per_frame': 1411.46, 'kept_per_frame_tracks>=10': np.float64(1371.88), 'frac_kept': 0.9719581142930016}
+{'movie': '5_2_dic', 'frames': '1850-1949', 'variant': 'temporal snr2.5 dark1.5', 'spots_per_frame': 2375.54, 'kept_per_frame_tracks>=10': np.float64(2318.17), 'frac_kept': 0.9758497015415443}
+{'movie': '5_2_dic', 'frames': '1850-1949', 'variant': 'temporal snr4 dark3', 'spots_per_frame': 2233.94, 'kept_per_frame_tracks>=10': np.float64(2183.49), 'frac_kept': 0.9774165823612093}
+{'movie': '5_2_dic', 'frames': '3550-3649', 'variant': 'spatial (exp 14)', 'spots_per_frame': 569.02, 'kept_per_frame_tracks>=10': np.float64(555.71), 'frac_kept': 0.9766089065410706}
+{'movie': '5_2_dic', 'frames': '3550-3649', 'variant': 'temporal snr2.5 dark1.5', 'spots_per_frame': 2522.0, 'kept_per_frame_tracks>=10': np.float64(2435.75), 'frac_kept': 0.9658009516256939}
+{'movie': '5_2_dic', 'frames': '3550-3649', 'variant': 'temporal snr4 dark3', 'spots_per_frame': 1719.4, 'kept_per_frame_tracks>=10': np.float64(1652.45), 'frac_kept': 0.961061998371525}
+{'movie': '31_2_dic', 'frames': '2800-2899', 'variant': 'spatial (exp 14)', 'spots_per_frame': 999.95, 'kept_per_frame_tracks>=10': np.float64(992.48), 'frac_kept': 0.992529626481324}
+{'movie': '31_2_dic', 'frames': '2800-2899', 'variant': 'temporal snr2.5 dark1.5', 'spots_per_frame': 2205.49, 'kept_per_frame_tracks>=10': np.float64(2117.95), 'frac_kept': 0.9603081401411931}
+{'movie': '31_2_dic', 'frames': '2800-2899', 'variant': 'temporal snr4 dark3', 'spots_per_frame': 1459.55, 'kept_per_frame_tracks>=10': np.float64(1417.82), 'frac_kept': 0.971408995923401}
+{'movie': '5_1_dic', 'frames': '350-449', 'variant': 'spatial (exp 14)', 'spots_per_frame': 2500.21, 'kept_per_frame_tracks>=10': np.float64(2467.93), 'frac_kept': 0.9870890845169006}
+{'movie': '5_1_dic', 'frames': '350-449', 'variant': 'temporal snr2.5 dark1.5', 'spots_per_frame': 3984.17, 'kept_per_frame_tracks>=10': np.float64(3955.27), 'frac_kept': 0.9927462934563536}
+{'movie': '5_1_dic', 'frames': '350-449', 'variant': 'temporal snr4 dark3', 'spots_per_frame': 3952.67, 'kept_per_frame_tracks>=10': np.float64(3924.32), 'frac_kept': 0.992827632967083}
+       movie     frames                  variant  spots_per_frame  kept_per_frame_tracks>=10  frac_kept
+0    5_2_dic    350-449         spatial (exp 14)          1077.41                    1033.41      0.959
+1    5_2_dic    350-449  temporal snr2.5 dark1.5          4423.12                    4375.91      0.989
+2    5_2_dic    350-449      temporal snr4 dark3          4280.16                    4230.33      0.988
+3    5_2_dic  1850-1949         spatial (exp 14)          1411.46                    1371.88      0.972
+4    5_2_dic  1850-1949  temporal snr2.5 dark1.5          2375.54                    2318.17      0.976
+5    5_2_dic  1850-1949      temporal snr4 dark3          2233.94                    2183.49      0.977
+6    5_2_dic  3550-3649         spatial (exp 14)           569.02                     555.71      0.977
+7    5_2_dic  3550-3649  temporal snr2.5 dark1.5          2522.00                    2435.75      0.966
+8    5_2_dic  3550-3649      temporal snr4 dark3          1719.40                    1652.45      0.961
+9   31_2_dic  2800-2899         spatial (exp 14)           999.95                     992.48      0.993
+10  31_2_dic  2800-2899  temporal snr2.5 dark1.5          2205.49                    2117.95      0.960
+11  31_2_dic  2800-2899      temporal snr4 dark3          1459.55                    1417.82      0.971
+12   5_1_dic    350-449         spatial (exp 14)          2500.21                    2467.93      0.987
+13   5_1_dic    350-449  temporal snr2.5 dark1.5          3984.17                    3955.27      0.993
+14   5_1_dic    350-449      temporal snr4 dark3          3952.67                    3924.32      0.993
+/home/stvngo/research/dicty/experiments/16-dic-tracking-20261208-0213/runs/20261208-022443-persist_test
