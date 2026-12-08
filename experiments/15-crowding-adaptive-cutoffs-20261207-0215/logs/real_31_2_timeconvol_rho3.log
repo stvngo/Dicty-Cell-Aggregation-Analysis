@@ -1,0 +1,36 @@
+detected 3303233 spots, 0.155 from the crowding rule
+linked 3266826
+31_2_timeconvol / crowd_rho3: overall support 0.570, per-frame null p95 median 4.99
+                      spots  dic_supported
+CAT                                       
+flicker (<5 frames)     116          0.147
+long (>=200), moving  41271          0.640
+long, stationary       9088          0.412
+medium (20-199)       14394          0.489
+short (5-19)            693          0.253
+                                     filter  spots_removed  removed_dic_supported  kept_dic_supported  tracks_removed
+                             min duration 5          0.002                  0.147               0.571           0.410
+                            min duration 10          0.005                  0.199               0.572           0.419
+                            min duration 20          0.012                  0.237               0.575           0.440
+                     mean_SNR >= p10 (1.59)          0.071                  0.270               0.593           0.523
+                     mean_SNR >= p25 (1.70)          0.105                  0.279               0.605           0.569
+                             not stationary          0.139                  0.412               0.596           0.443
+duration 10 + mean_SNR p10 + not stationary          0.192                  0.366               0.619           0.556
+Traceback (most recent call last):
+  File "/home/stvngo/research/dicty/experiments/15-crowding-adaptive-cutoffs-20261207-0215/run_real.py", line 100, in <module>
+    main()
+  File "/home/stvngo/research/dicty/experiments/15-crowding-adaptive-cutoffs-20261207-0215/run_real.py", line 90, in main
+    tab = s.groupby(["WINDOW", "RULE"], observed=True).agg(spots=("ID", "size"), dic_supported=("SUPPORTED", "mean")).round(3)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/stvngo/research/dicty/experiments/.venv/lib/python3.12/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/stvngo/research/dicty/experiments/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 13788, in groupby
+    return DataFrameGroupBy(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/stvngo/research/dicty/experiments/.venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ^^^^^^^^^^^^
+  File "/home/stvngo/research/dicty/experiments/.venv/lib/python3.12/site-packages/pandas/core/groupby/grouper.py", line 925, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'RULE'

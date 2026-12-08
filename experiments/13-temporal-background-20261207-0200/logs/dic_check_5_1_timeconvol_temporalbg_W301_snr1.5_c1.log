@@ -1,0 +1,16 @@
+5_1_timeconvol / temporalbg_W301_snr1.5_c1: overall support 0.470, per-frame null p95 median 4.26
+                      spots  dic_supported
+CAT                                       
+flicker (<5 frames)     224          0.152
+long (>=200), moving  28858          0.511
+long, stationary        321          0.265
+medium (20-199)       30807          0.451
+short (5-19)           1611          0.193
+                                     filter  spots_removed  removed_dic_supported  kept_dic_supported  tracks_removed
+                             min duration 5          0.004                  0.152               0.471           0.406
+                            min duration 10          0.011                  0.172               0.473           0.416
+                            min duration 20          0.030                  0.188               0.479           0.444
+                     mean_SNR >= p10 (1.75)          0.014                  0.167               0.475           0.421
+                     mean_SNR >= p25 (2.02)          0.053                  0.172               0.487           0.473
+                             not stationary          0.005                  0.265               0.471           0.403
+duration 10 + mean_SNR p10 + not stationary          0.027                  0.191               0.478           0.433

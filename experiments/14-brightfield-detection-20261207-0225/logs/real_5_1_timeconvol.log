@@ -1,0 +1,25 @@
+detected 6258949 spots in 137s
+linked 6198202 in 444s
+                       reference                      mode     n_dic      n_fl  dic_with_fl  fl_with_dic     frames
+0   fluor combined rule (exp 11)  DIC averaged +-25 frames  2447.259  1409.444        0.454        0.747     0-1333
+1   fluor combined rule (exp 11)             instantaneous  2447.259  1409.444        0.449        0.748     0-1333
+2   fluor replica (threshold 99)  DIC averaged +-25 frames  2447.259   542.037        0.196        0.786     0-1333
+3   fluor replica (threshold 99)             instantaneous  2447.259   542.037        0.194        0.788     0-1333
+4   fluor combined rule (exp 11)  DIC averaged +-25 frames  1448.462   864.731        0.537        0.852  1333-2666
+5   fluor combined rule (exp 11)             instantaneous  1448.462   864.731        0.536        0.870  1333-2666
+6   fluor replica (threshold 99)  DIC averaged +-25 frames  1448.462   276.500        0.193        0.880  1333-2666
+7   fluor replica (threshold 99)             instantaneous  1448.462   276.500        0.190        0.893  1333-2666
+8   fluor combined rule (exp 11)  DIC averaged +-25 frames   790.593   232.074        0.228        0.784  2666-4000
+9   fluor combined rule (exp 11)             instantaneous   790.593   232.074        0.229        0.803  2666-4000
+10  fluor replica (threshold 99)  DIC averaged +-25 frames   790.593    11.519        0.008        0.467  2666-4000
+11  fluor replica (threshold 99)             instantaneous   790.593    11.519        0.008        0.497  2666-4000
+                         tracks     frames  median_speed_um_min  p90_speed_um_min        n
+0                DIC (this exp)     0-1333                1.451             4.143  2752794
+1                DIC (this exp)  1333-2666                1.921             6.628  1632696
+2                DIC (this exp)  2666-4000                0.896             7.005   900629
+3  fluor combined rule (exp 11)     0-1333                0.418             1.150  1836273
+4  fluor combined rule (exp 11)  1333-2666                0.811             2.462  1078647
+5  fluor combined rule (exp 11)  2666-4000                0.680             3.083   268648
+6  fluor replica (threshold 99)     0-1333                0.579             1.839   691326
+7  fluor replica (threshold 99)  1333-2666                0.991             2.932   346485
+8  fluor replica (threshold 99)  2666-4000                0.828             4.703    13522

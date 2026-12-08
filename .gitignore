@@ -36,3 +36,6 @@ simulation/output/
 experiments/_cache/
 experiments/.venv/
 experiments/*/runs/
+
+# marimo session cache
+**/__marimo__/
