@@ -51,6 +51,11 @@ class AKTParams:
     cutoff_percentile: float = 0.9      # KEY_CUTOFF_PERCENTILE
     percentile_method: str = "higher"
     kalman_occlusion_cumulative: bool = True   # TrackMate behaviour; False = reset on detection
+    # --- optional extensions (exp 17, 2026-12-08); the defaults (None) reproduce TrackMate exactly -------------
+    kalman_max_coast: int | None = None   # drop a filter after this many CONSECUTIVE frames without a detection
+                                          # (TrackMate keeps coasting along the predicted velocity up to max_frame_gap)
+    max_link_disp: float | None = None    # Kalman-stage link allowed only if |new detection - last detection| <=
+    max_link_disp_per_frame: float = 1.0  #   max_link_disp + max_link_disp_per_frame * (frames since last detection - 1)
 
     def to_dict(self):
         return asdict(self)
@@ -117,6 +122,7 @@ def kalman_stage(spots: pd.DataFrame, p: AKTParams, log=print):
     kf = _KF(p.kalman_radius / 3.0, r_std)
     # filter state arrays
     X = np.zeros((0, 4)); P = np.zeros((0, 4, 4)); last = np.zeros(0, np.int64); nocc = np.zeros(0, np.int64)
+    miss = np.zeros(0, np.int64); lastxy = np.zeros((0, 2)); lastf = np.zeros(0, np.int64)   # for the exp 17 options
     prev_orphans = frames[first][["ID", "POSITION_X", "POSITION_Y"]].to_numpy()
     maxc, maxc0 = p.kalman_radius ** 2, p.initial_radius ** 2
     t0 = time.time()
@@ -139,6 +145,9 @@ def kalman_stage(spots: pd.DataFrame, p: AKTParams, log=print):
                 d2 = ((Xp[ri, :2] - meas[ci, 1:3]) ** 2).sum(1)
                 d2[d2 == 0] = MIN_NORMAL  # SquareDistCostFunction
                 ok = d2 < maxc
+                if p.max_link_disp is not None:
+                    disp = np.hypot(*(meas[ci, 1:3] - lastxy[ri]).T)
+                    ok &= disp <= p.max_link_disp + p.max_link_disp_per_frame * (f - lastf[ri] - 1)
                 ri, ci, d2 = ri[ok], ci[ok], d2[ok]
             if len(ri):
                 alt = _alt_cost(d2, p.alt_factor, 1.0)
@@ -152,12 +161,13 @@ def kalman_stage(spots: pd.DataFrame, p: AKTParams, log=print):
                     X[r] = Xp[r] + K @ (z - kf.H @ Xp[r])
                     P[r] = (np.eye(4) - K @ kf.H) @ Pp[r]
                     last[r] = int(meas[c, 0])
+                    lastxy[r] = z; lastf[r] = f; miss[r] = 0
                     orphan[c] = False
                     childless[r] = False
                     if not p.kalman_occlusion_cumulative:
                         nocc[r] = 0
         # 3. nucleate new filters from previous orphans -> current orphans
-        newX, newlast = [], []
+        newX, newlast, newxy = [], [], []
         cur = meas[orphan]
         if len(prev_orphans) and len(cur):
             tr = cKDTree(cur[:, 1:3])
@@ -176,7 +186,7 @@ def kalman_stage(spots: pd.DataFrame, p: AKTParams, log=print):
                     s, t = prev_orphans[r], cur[c]
                     edges_s.append(int(s[0])); edges_t.append(int(t[0])); edges_c.append(cost)
                     edges_k.append("nucleate")
-                    newX.append([t[1], t[2], t[1] - s[1], t[2] - s[2]]); newlast.append(int(t[0]))
+                    newX.append([t[1], t[2], t[1] - s[1], t[2] - s[2]]); newlast.append(int(t[0])); newxy.append([t[1], t[2]])
                     taken[c] = True
                 cur = cur[~taken]
         prev_orphans = cur
@@ -185,13 +195,18 @@ def kalman_stage(spots: pd.DataFrame, p: AKTParams, log=print):
             X[childless] = Xp[childless]
             P[childless] = Pp[childless]
             nocc[childless] += 1
+            miss[childless] += 1
             keep = nocc <= p.max_frame_gap
+            if p.kalman_max_coast is not None:
+                keep &= miss <= p.kalman_max_coast
             X, P, last, nocc = X[keep], P[keep], last[keep], nocc[keep]
+            miss, lastxy, lastf = miss[keep], lastxy[keep], lastf[keep]
         if newX:
             k = len(newX)
             X = np.vstack([X, np.array(newX)])
             P = np.concatenate([P, np.repeat(np.eye(4)[None] * MIN_NORMAL, k, 0)])
             last = np.concatenate([last, newlast]); nocc = np.concatenate([nocc, np.zeros(k, np.int64)])
+            miss = np.concatenate([miss, np.zeros(k, np.int64)]); lastxy = np.vstack([lastxy, np.array(newxy)]); lastf = np.concatenate([lastf, np.full(k, f)])
         if f % 500 == 0:
             log(f"  kalman frame {f}: active filters {len(X)}, edges {len(edges_s)}, {time.time() - t0:.0f}s")
     return pd.DataFrame({"SPOT_SOURCE_ID": np.array(edges_s, np.int64), "SPOT_TARGET_ID": np.array(edges_t, np.int64),

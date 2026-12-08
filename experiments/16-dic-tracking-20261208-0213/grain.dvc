@@ -1,0 +1,6 @@
+outs:
+- md5: 8e9290c69f5ce3f08ea21e41ff9a7fb0.dir
+  size: 3146112
+  nfiles: 3
+  hash: md5
+  path: grain
