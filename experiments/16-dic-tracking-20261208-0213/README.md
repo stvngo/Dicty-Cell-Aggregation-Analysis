@@ -155,10 +155,62 @@ exp 14's:
 `score_labels.py LABELS.json runs/*-label_kit/crops.json` gives precision and recall by movie × phase, and precision
 by rule (spatial vs temporal unit). This calibrates the 0.08 floor.
 
+## 7 · User review of the videos and follow-up checks (2026-12-08; `check_saturation_links.py`, `runs/*-check_saturation_links`)
+**User's observations, from watching the three videos.**
+* Linking is slightly jumpy in every movie, worst at the beginning: long straight track segments cross the screen
+  where a cell should move a few pixels at most. This drops substantially later in the movie.
+* In the second half, tracks are of very high quality. In late 5_2 the dispersing cells' tracks "genuinely look
+  like particle movements".
+* **Not all cells are detected at first:** 5_1 until frame ~150–300, 5_2 until ~500–600. The user suspects the high
+  early brightness.
+* 31_2 detects most cells from the start and links far better. Its brightness barely drops at first.
+* The "stationary" tracklets are cells that stay still for a while: the same cell's detection persists in place.
+  They are not debris.
+
+**Check 1: early under-detection.** Detection density in the central 200 px, first 50 frames vs frames 400–600:
+
+| movie | centre (per 1000 px²) | periphery |
+|---|---|---|
+| 5_1 | 9.2 → 12.6 (**−27%** early) | 10.2 → 11.9 (−14%) |
+| 5_2 | 8.3 → 11.4 (**−27%**) | 9.3 → 11.4 (−19%) |
+| 31_2 | 14.3 → 14.6 (flat) | 13.7 → 14.1 (flat) |
+
+The observation is confirmed, strongest in the bright centre and absent in 31_2. My own stills agree (5_1 frame 40,
+5_2 frame 100): grey cells in the bright centre have no marker, while those in the periphery do.
+
+**It is not camera saturation.**
+* 5_1 / 5_2 start with a centre median of ~54,000 counts and a maximum of ~60,000, below the 65,535 ceiling.
+* Under 0.5% of centre pixels are within 2% of the movie's maximum.
+* 31_2 starts at ~28,000.
+
+**Open.** The early bright frames have lower cell contrast. This could be a non-linear camera response near high
+counts, or a real change (cells settling onto the substrate). It is not the global dimming itself, which exp 16
+showed is harmless as a pure gain change. A test: follow the same tracked cells from frame ~50 to ~500 and see
+whether their relative contrast rises.
+
+**Check 2: the long straight links come from the Kalman stage, not from gap closing.**
+* Links longer than 10 px are 0.03–0.4% of links: 7.9 k (5_1), 14.7 k (5_2), 6.2 k (31_2); of those, 1.2 k / 2.3 k /
+  1.0 k are over 30 px.
+* They are most frequent in frames 0–300.
+* They bridge 8–17-frame gaps. Gap closing is capped at 5 px, so it cannot make them.
+* The cause is AKT's occlusion handling: a Kalman filter that loses its cell keeps predicting along its estimated
+  velocity for up to `max_frame_gap` = 30 frames. A detection within the 5 px search radius of that drifted
+  prediction is then linked.
+* Early, detections are missed (check 1) and velocity estimates are noisy, so the prediction runs off in straight
+  lines.
+* **Fix for the next iteration:**
+  * limit Kalman coasting to a few frames;
+  * cap a link's displacement by the frame gap (e.g. ≤ 5 px + 1 px per missed frame);
+  * then apply exp 12's track filter (duration ≥ 10) for analyses.
+
 ## Conclusions so far
 * **The dimming is harmless.** It is a uniform gain change, and the detector is scale-invariant.
 * **The dish edge and the 31_2 organism are masked** (1–4% and 5.5% of the field).
 * **The crowding-proof combined detector roughly triples the dense-carpet detections in 5_2** and adds +16–17% in
   5_1 / 31_2. It stays clean on the bright part of sparse frames.
 * **The two-level DIC tracks are the first instantaneous (15 s) cell trajectories for the new movies.**
-* **Pending:** the labels, to measure precision and recall and settle the floor.
+* **The stationary tracklets are cells resting in place** (user review); keep them.
+* **Pending:**
+  * the labels, to measure precision and recall and settle the floor;
+  * the linking fix (Kalman coasting + displacement cap);
+  * the cause of early under-detection in 5_1 / 5_2.
