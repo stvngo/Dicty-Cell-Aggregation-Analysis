@@ -1,0 +1,2 @@
+== 31_2
+2711 {'W1': {'median_cos': 0.726, 'frac_cos_gt_0.9': 0.323, 'frac_cos_lt_0': 0.215}, 'W3': {'median_cos': 0.849, 'frac_cos_gt_0.9': 0.425, 'frac_cos_lt_0': 0.146}, 'W5': {'median_cos': 0.922, 'frac_cos_gt_0.9': 0.547, 'frac_cos_lt_0': 0.086}, 'W7': {'median_cos': 0.943, 'frac_cos_gt_0.9': 0.612, 'frac_cos_lt_0': 0.072}}

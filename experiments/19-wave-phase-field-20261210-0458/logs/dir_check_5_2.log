@@ -1,0 +1,2 @@
+== 5_2
+4799 {'W1': {'median_cos': 0.882, 'frac_cos_gt_0.9': 0.467, 'frac_cos_lt_0': 0.114}, 'W3': {'median_cos': 0.935, 'frac_cos_gt_0.9': 0.584, 'frac_cos_lt_0': 0.058}, 'W5': {'median_cos': 0.964, 'frac_cos_gt_0.9': 0.7, 'frac_cos_lt_0': 0.029}, 'W7': {'median_cos': 0.97, 'frac_cos_gt_0.9': 0.741, 'frac_cos_lt_0': 0.022}}

@@ -1,0 +1,6 @@
+outs:
+- md5: 1004e192c6e56a6dd0d20f857d809db3.dir
+  size: 589192644
+  nfiles: 3
+  hash: md5
+  path: videos

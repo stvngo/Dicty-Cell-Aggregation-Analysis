@@ -1,0 +1,2 @@
+== 5_1
+5448 {'W1': {'median_cos': 0.858, 'frac_cos_gt_0.9': 0.427, 'frac_cos_lt_0': 0.126}, 'W3': {'median_cos': 0.928, 'frac_cos_gt_0.9': 0.563, 'frac_cos_lt_0': 0.059}, 'W5': {'median_cos': 0.966, 'frac_cos_gt_0.9': 0.72, 'frac_cos_lt_0': 0.033}, 'W7': {'median_cos': 0.975, 'frac_cos_gt_0.9': 0.768, 'frac_cos_lt_0': 0.029}}

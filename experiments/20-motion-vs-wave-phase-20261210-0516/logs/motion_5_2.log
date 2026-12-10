@@ -1,0 +1,1 @@
+{'samples': 4981424, 'samples_valid': 4273058, 'samples_valid_moving': 2858601, 'mean_A_all': 0.0664038778294474, 'mean_A_rising': 0.10248295880273495, 'mean_A_falling': 0.030033666677923104, 'mean_A_ctrl': 0.043417458677635364}
