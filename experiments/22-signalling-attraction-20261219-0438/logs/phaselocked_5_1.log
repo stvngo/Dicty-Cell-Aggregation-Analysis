@@ -1,0 +1,70 @@
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:88: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(500)])
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:88: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(500)])
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:88: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(500)])
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:78: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)   # each lineage's curve relative to its own mean (removes steady drift)
+/home/stvngo/research/dicty/experiments/22-signalling-attraction-20261219-0438/phase_locked.py:88: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(500)])
+      state           phase distance_px  lineages  modulation_depth         depth_ci  peak_phase_deg
+oscillating   cluster phase        3-20        19            0.2079 [0.1335, 0.3408]           -15.0
+oscillating   cluster phase       20-40        21            0.0806 [0.0723, 0.1822]            15.0
+oscillating   cluster phase       40-60        20            0.1488 [0.1116, 0.2566]           -15.0
+oscillating shifted control        3-20        19            0.1025 [0.0701, 0.2451]           135.0
+oscillating shifted control       20-40        20            0.0690 [0.0494, 0.2086]          -105.0
+oscillating shifted control       40-60        20            0.1027 [0.0482, 0.2597]           -75.0
+      quiet   cluster phase        3-20        11            0.2418 [0.1377, 0.4204]            75.0
+      quiet   cluster phase       20-40        12            0.1501  [0.088, 0.4453]           -75.0
+      quiet   cluster phase       40-60        12            0.1127 [0.0543, 0.2461]           -45.0
+      quiet shifted control        3-20        10            0.1153 [0.0787, 0.2441]           135.0
+      quiet shifted control       20-40        11            0.1302 [0.0639, 0.4251]            15.0
+      quiet shifted control       40-60        11            0.0938 [0.0457, 0.2232]           165.0
+wave outward from cluster (mean n . r_out): {'mean': {False: 0.17836580545324637, True: 0.10908622871186112}, 'count': {False: 375, True: 2126}}
