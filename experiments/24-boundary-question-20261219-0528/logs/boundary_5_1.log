@@ -1,0 +1,41 @@
+A done 100s
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:42: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  g = g[g.notna().sum(1) >= NB - 2]; g = g.sub(g.mean(1), axis=0)
+/home/stvngo/research/dicty/experiments/24-boundary-question-20261219-0528/boundary.py:44: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  mean = g.mean(0).reindex(range(NB)).to_numpy(); bs = np.array([g.iloc[rng.integers(0, len(g), len(g))].mean(0).reindex(range(NB)).to_numpy() for _ in range(nboot)])
+B1 done 137s
+B2 done 140s
+{'A': {'bright_frac|phi': {'depth': 0.03989370086604028, 'depth_ci': [0.030418146569097353, 0.05161820479497405], 'lineages': 22, 'min_phase_deg': 14.999999999999996, 'max_phase_deg': 165.0}, 'bright_frac|phi_ctrl': {'depth': 0.0036926086861203927, 'depth_ci': [0.00358201197641577, 0.013786392587276935], 'lineages': 21, 'min_phase_deg': 74.99999999999999, 'max_phase_deg': -15.000000000000009}, 'fragments|phi': {'depth': 0.25524861757316514, 'depth_ci': [0.14790558260376915, 0.38251904086842814], 'lineages': 22, 'min_phase_deg': -165.00000000000003, 'max_phase_deg': -15.000000000000009}, 'fragments|phi_ctrl': {'depth': 0.07372932256994907, 'depth_ci': [0.059701934810190205, 0.20341006071789874], 'lineages': 21, 'min_phase_deg': -165.00000000000003, 'max_phase_deg': 104.99999999999999}, 'area_rel|phi': {'depth': 0.10965008565139407, 'depth_ci': [0.0685224207584749, 0.16379876006202593], 'lineages': 22, 'min_phase_deg': 104.99999999999999, 'max_phase_deg': -105.00000000000001}, 'area_rel|phi_ctrl': {'depth': 0.060195292597845534, 'depth_ci': [0.03840903244191262, 0.11809367086697219], 'lineages': 21, 'min_phase_deg': -75.0, 'max_phase_deg': -165.00000000000003}}, 'B2_events_rayleigh': {'open': (nan, nan, 0), 'close': (nan, nan, 3), 'open_ctrl': (nan, nan, 0), 'close_ctrl': (nan, nan, 2)}, 'cluster_pairs': 253}
+{'along': (0.209, 0.0582, 6786540), 'across': (0.0471, 0.0768, 2594019), 'all': (0.1381, 0.0496, 13389352)}
