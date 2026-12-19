@@ -1,0 +1,5 @@
+16370 firings, 4132 valid (462 cells); A95 0.300; 8s
+   frames  firings  pairs  relay_speed_um_min  field_speed_um_min
+ 500-1000      775   4845               384.9               335.0
+1000-1500     3167  53648               337.9               289.6
+{'movie': '5_2', 'band_frames': [8, 60], 'seconds': 9.272572994232178, 'A95_cell': 0.3000270815202746, 'firings': 16370, 'firings_valid': 4132, 'cells': 462, 'pairs': 58963, 'relay_slope_frames_per_px': 0.0438171901623349, 'relay_intercept_frames': 0.08147806077630718, 'relay_speed_um_min': 340.6251278255099, 'control_slope': 0.0003635507041476265, 'isi_median_min': 5.5, 'isi_p05_min': 5.0, 'pacemaker': {'cells': 267, 'split_half_rho': 0.2997961111062076, 'perm_95': 0.12247063344257003, 'lead_vs_source_rho': -0.031393620087662784, 'lead_vs_neighbour_lead_rho': 0.1348051133399316, 'median_lead_deg': -6.469918035635735}}

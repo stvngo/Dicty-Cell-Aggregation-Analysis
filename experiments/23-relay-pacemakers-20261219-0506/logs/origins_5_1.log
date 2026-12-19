@@ -1,0 +1,21 @@
+/home/stvngo/research/dicty/experiments/23-relay-pacemakers-20261219-0506/origins.py:48: RuntimeWarning: Mean of empty slice
+  src = np.where(vf >= 0.3, np.nanmean(np.where(np.isfinite(div[w]), div[w], np.nan), axis=0), np.nan)
+/home/stvngo/research/dicty/experiments/23-relay-pacemakers-20261219-0506/origins.py:53: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  okl = np.isfinite(lr); rl = stats.spearmanr(lr[okl], agg[okl])[0] if okl.sum() > 50 else np.nan
+   frames   lo  valid_blocks  rho_source_vs_late_aggregates  null_min  null_max  rho_leaders_vs_late_aggregates  rho_source_vs_leaders  leader_frac_of_valid
+    0-250    0             0                            NaN       NaN       NaN                             NaN                    NaN                 0.013
+  250-500  250           353                         -0.023    -0.171     0.196                           0.024                  0.007                 0.029
+  500-750  500          3514                         -0.046    -0.040     0.043                          -0.002                 -0.014                 0.029
+ 750-1000  750          3560                         -0.059    -0.079     0.132                          -0.005                 -0.110                 0.026
+1000-1250 1000          3554                          0.061    -0.060     0.026                           0.036                 -0.034                 0.028
+1250-1500 1250          3560                         -0.034    -0.089     0.071                           0.023                 -0.018                 0.029
+1500-1750 1500          3419                          0.012    -0.119     0.087                           0.026                 -0.062                 0.029
+1750-2000 1750          3317                         -0.003    -0.046     0.058                           0.018                 -0.023                 0.031
+2000-2250 2000          3239                          0.140    -0.119     0.066                          -0.052                 -0.044                 0.024
+2250-2500 2250          2081                          0.204    -0.011     0.167                          -0.141                 -0.088                 0.018
+2500-2750 2500           924                          0.219    -0.164     0.192                          -0.046                  0.018                 0.014
+2750-3000 2750           106                         -0.004    -0.158     0.212                           0.049                  0.130                 0.009
+3000-3250 3000             0                            NaN       NaN       NaN                           0.110                    NaN                 0.006
+3250-3500 3250             0                            NaN       NaN       NaN                           0.079                    NaN                 0.009
+3500-3750 3500             0                            NaN       NaN       NaN                             NaN                    NaN                 0.008
+3750-4000 3750             0                            NaN       NaN       NaN                             NaN                    NaN                 0.009

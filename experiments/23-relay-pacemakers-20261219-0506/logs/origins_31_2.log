@@ -1,0 +1,14 @@
+/home/stvngo/research/dicty/experiments/23-relay-pacemakers-20261219-0506/origins.py:48: RuntimeWarning: Mean of empty slice
+  src = np.where(vf >= 0.3, np.nanmean(np.where(np.isfinite(div[w]), div[w], np.nan), axis=0), np.nan)
+   frames   lo  valid_blocks  rho_source_vs_late_aggregates  null_min  null_max  rho_leaders_vs_late_aggregates  rho_source_vs_leaders  leader_frac_of_valid
+    0-250    0             0                            NaN       NaN       NaN                             NaN                    NaN                 0.007
+  250-500  250             1                            NaN       NaN       NaN                             NaN                    NaN                 0.024
+  500-750  500          2969                         -0.003    -0.029     0.053                           0.014                 -0.015                 0.030
+ 750-1000  750          3187                         -0.010    -0.041     0.093                           0.017                 -0.024                 0.028
+1000-1250 1000          3071                         -0.053    -0.109     0.033                           0.020                 -0.016                 0.033
+1250-1500 1250          2422                         -0.069    -0.043     0.062                          -0.008                 -0.011                 0.036
+1500-1750 1500          1552                          0.031    -0.061     0.078                          -0.011                 -0.042                 0.036
+1750-2000 1750          1313                          0.119    -0.088     0.109                           0.004                 -0.011                 0.033
+2000-2250 2000          1306                          0.256    -0.061     0.165                           0.062                 -0.031                 0.030
+2250-2500 2250           536                          0.122    -0.304     0.089                           0.033                  0.023                 0.025
+2500-2750 2500           104                          0.445    -0.442     0.140                           0.063                  0.246                 0.016
